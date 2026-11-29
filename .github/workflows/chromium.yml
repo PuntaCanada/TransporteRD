@@ -51,4 +51,5 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: visual-review
+          retention-days: 3
           path: screenshots
