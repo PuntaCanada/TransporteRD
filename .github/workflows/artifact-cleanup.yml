@@ -1,0 +1,33 @@
+name: Safe artifact cleanup
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/artifact-cleanup.yml','scripts/cleanup-artifacts.mjs']
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: Delete only eligible old artifacts
+        type: boolean
+        default: false
+  schedule:
+    - cron: '23 3 * * 0'
+permissions:
+  contents: read
+  actions: write
+  pull-requests: read
+concurrency:
+  group: safe-artifact-cleanup
+  cancel-in-progress: false
+jobs:
+  cleanup:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Inventory and safe cleanup
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          APPLY_CLEANUP: ${{ github.event_name == 'schedule' || (github.event_name == 'push' && contains(github.event.head_commit.message, '[apply-artifact-cleanup]')) || (github.event_name == 'workflow_dispatch' && inputs.apply) }}
+        run: node scripts/cleanup-artifacts.mjs
