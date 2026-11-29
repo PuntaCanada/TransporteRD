@@ -1,0 +1,14 @@
+{
+  "slug": "transporterd",
+  "name": "TransporteRD",
+  "headline": "Muévete por RD.\nInformación de transporte.",
+  "subtitle": "Rutas · Transporte público",
+  "bg": "#173d50",
+  "accent": "#a2e0dd",
+  "mark": "TR",
+  "public": "public",
+  "image": "social-card.png",
+  "pages": [
+    "index.html"
+  ]
+}
