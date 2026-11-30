@@ -95,7 +95,7 @@ window.routeData = [
       "07:00 09:00 11:00 14:00 16:00 18:30"
     ],
     "extra": null,
-    "note": "Additional 15:00 listing on Sunday/holiday page requires confirmation"
+    "note": "15:00: confirmar con operador"
   },
   {
     "from": "Puerto Plata",
@@ -109,7 +109,7 @@ window.routeData = [
       "07:00 09:00 11:00 14:00 16:00 18:30"
     ],
     "extra": null,
-    "note": "Additional 15:00 listing on Sunday/holiday page requires confirmation"
+    "note": "15:00: confirmar con operador"
   },
   {
     "from": "Sosúa",
