@@ -4,7 +4,7 @@ window.routeData = [
     "to": "Santiago",
     "operator": "Metro",
     "source": "https://www.metroserviciosturisticos.com/horarios",
-    "fare": null,
+    "fare": 475,
     "checked": "2026-11-30",
     "schedule": [
       "07:00 09:00 11:00 12:30 14:00 16:00 19:00",
@@ -46,7 +46,7 @@ window.routeData = [
     "to": "Santo Domingo",
     "operator": "Metro",
     "source": "https://www.metroserviciosturisticos.com/horarios",
-    "fare": null,
+    "fare": 475,
     "checked": "2026-11-30",
     "schedule": [
       "08:40 10:40 12:40 14:30 15:40 17:40 20:00",
