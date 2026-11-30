@@ -18,7 +18,7 @@ for(const dest of c.split('/').map(x=>x.trim()).filter(Boolean)){const key=norm(
 if(fares.size<10||schedules.size<10)throw Error('Incomplete Metro source');
 return [...fares].map(([key,r])=>{const s=schedules.get(key);if(!s||s.days.some(x=>!x.length))throw Error('Missing timetable: '+key);return {...r,operator:'Metro',source,schedule:s.days.map(x=>[...new Set(x)].sort().join(' ')),extra:[...new Set(s.restricted)].join('; ')||null}});
 }
-export function mergeMetro(old,fresh,date){const key=r=>norm(r.from)+'|'+norm(r.to);const next=new Map(fresh.map(r=>[key(r),r]));for(const r of old.filter(r=>r.operator==='Metro'))if(!next.has(key(r)))throw Error('Previously known route missing; review required: '+key(r));return [...fresh.map(r=>({...r,checked:date})),...old.filter(r=>r.operator!=='Metro')]}
+export function mergeMetro(old,fresh,date){const key=r=>norm(r.from)+'|'+norm(r.to);const next=new Map(fresh.map(r=>[key(r),r]));for(const r of old.filter(r=>r.operator==='Metro'))if(!next.has(key(r)))throw Error('Previously known route missing; review required: '+key(r));const previous=new Map(old.filter(r=>r.operator==='Metro').map(r=>[key(r),r]));return [...fresh.map(r=>({...r,...(previous.get(key(r))?.note?{note:previous.get(key(r)).note}:{}),checked:date})),...old.filter(r=>r.operator!=='Metro')]}
 if(process.argv[1]?.endsWith('/refresh-metro.mjs')){
 const response=await fetch(source,{signal:AbortSignal.timeout(25000)});if(!response.ok)throw Error('HTTP '+response.status);
 const html=await response.text();const old=JSON.parse(readFileSync('public/routes-data.js','utf8').replace(/^window.routeData = /,'').replace(/;\s*$/,''));
