@@ -1,0 +1,43 @@
+name: Transport source refresh
+on:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: '35 9 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: transport-refresh-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node --test scripts/refresh-metro.test.mjs
+  live-validate:
+    if: github.event_name == 'pull_request'
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/refresh-metro.mjs
+      - run: git diff -- public/routes-data.js
+  refresh:
+    if: github.event_name != 'pull_request'
+    needs: test
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/refresh-metro.mjs
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add public/routes-data.js
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh published Metro transport data'
+            git push
+          fi
