@@ -15,6 +15,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: node --test scripts/refresh-metro.test.mjs
+  live-validate:
+    if: github.event_name == 'pull_request'
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/refresh-metro.mjs
+      - run: git diff -- public/routes-data.js
   refresh:
     if: github.event_name != 'pull_request'
     needs: test
