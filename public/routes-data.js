@@ -210,5 +210,41 @@ window.routeData = [
     "source": "https://mex.mirex.gob.do/preguntas-frecuentes/",
     "fare": null,
     "checked": null
+  },
+  {
+    "from": "Higüey",
+    "to": "San Pedro de Macorís",
+    "operator": "APTPRA",
+    "source": "https://www.reservabus.com/autobus-de-higuey-a-san-pedro-de-macoris",
+    "fare": null,
+    "checked": "2026-11-30",
+    "status": "third-party"
+  },
+  {
+    "from": "San Pedro de Macorís",
+    "to": "Higüey",
+    "operator": "APTPRA",
+    "source": "https://www.reservabus.com/autobus-de-san-pedro-de-macoris-a-higuey",
+    "fare": null,
+    "checked": "2026-11-30",
+    "status": "third-party"
+  },
+  {
+    "from": "Higüey",
+    "to": "Santo Domingo",
+    "operator": "APTPRA",
+    "source": "https://www.guagualine.com/en/operator/aptpra/",
+    "fare": null,
+    "checked": "2026-11-30",
+    "status": "third-party"
+  },
+  {
+    "from": "Santo Domingo",
+    "to": "Higüey",
+    "operator": "APTPRA",
+    "source": "https://www.guagualine.com/en/operator/aptpra/",
+    "fare": null,
+    "checked": "2026-11-30",
+    "status": "third-party"
   }
 ];
