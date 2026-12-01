@@ -1,0 +1,3 @@
+# Website project standards
+
+Before planning or modifying this project, read the current central standards at https://github.com/PuntaCanada/comparanetrd/blob/main/.github/website-standards/WEBSITE-STANDARDS.md using authorized repository access. Apply them together with existing local instructions; preserve stricter safeguards. Do not copy private central documentation into public output. If access fails, report that limitation rather than assuming compliance. No paid changes without explicit approval. Preserve existing tests, data and security. This reference is documentation, not an automatic CI gate.
