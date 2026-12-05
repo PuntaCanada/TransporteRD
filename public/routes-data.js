@@ -10,7 +10,7 @@ window.routeData = [
       "07:00 09:00 10:00 11:00 12:30 14:00 16:00 17:00 19:00"
     ],
     "extra": null,
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   {
     "from": "Santo Domingo",
@@ -23,7 +23,7 @@ window.routeData = [
       "07:00 09:00 11:00 14:00 16:00 17:00 19:00"
     ],
     "extra": null,
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   {
     "from": "Santo Domingo",
@@ -36,7 +36,7 @@ window.routeData = [
       "07:00 11:00 14:00 16:00"
     ],
     "extra": null,
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   {
     "from": "Santiago",
@@ -49,7 +49,7 @@ window.routeData = [
       "07:00 08:40 10:40 12:40 14:30 15:40 16:40 17:40 20:00"
     ],
     "extra": "06:00 (De lunes a viernes)",
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   {
     "from": "Santiago",
@@ -62,7 +62,7 @@ window.routeData = [
       "09:20 11:20 13:20 16:20 18:20 19:20 21:15"
     ],
     "extra": null,
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   {
     "from": "Santiago",
@@ -75,7 +75,7 @@ window.routeData = [
       "09:20 11:20 13:20 16:20 18:20"
     ],
     "extra": null,
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   {
     "from": "Puerto Plata",
@@ -89,7 +89,7 @@ window.routeData = [
     ],
     "extra": null,
     "note": "15:00: confirmar con operador",
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   {
     "from": "Puerto Plata",
@@ -103,7 +103,7 @@ window.routeData = [
     ],
     "extra": null,
     "note": "15:00: confirmar con operador",
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   {
     "from": "Sosúa",
@@ -116,7 +116,7 @@ window.routeData = [
       "10:00 13:00 14:00 17:30"
     ],
     "extra": "15:00 (De viernes a Domingo)",
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   {
     "from": "Sosúa",
@@ -129,7 +129,7 @@ window.routeData = [
       "10:00 13:00 14:00 17:30"
     ],
     "extra": "15:00 (De viernes a Domingo)",
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   {
     "from": "Santo Domingo",
