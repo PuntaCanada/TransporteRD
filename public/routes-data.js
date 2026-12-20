@@ -136,16 +136,22 @@ window.routeData = [
     "to": "Bávaro / Punta Cana",
     "operator": "Expreso Bávaro",
     "source": "https://www.expresobavaro.com/preguntas-frecuentes-expreso-bavaro",
-    "fare": 400,
-    "checked": "2026-11-30"
+    "fare": null,
+    "checked": "2026-12-20",
+    "status": "third-party",
+    "note": "FAQ: RD$ 400 · APTPRA (05/2026): RD$ 600 · confirmar con operador",
+    "priceSource": "https://quisqueyard.com.do/2026/05/26/suben-tarifas-de-autobuses-en-rutas-del-este-y-sur/"
   },
   {
     "from": "Bávaro / Punta Cana",
     "to": "Santo Domingo",
     "operator": "Expreso Bávaro",
     "source": "https://www.expresobavaro.com/preguntas-frecuentes-expreso-bavaro",
-    "fare": 400,
-    "checked": "2026-11-30"
+    "fare": null,
+    "checked": "2026-12-20",
+    "status": "third-party",
+    "note": "FAQ: RD$ 400 · 03/2025: RD$ 500 · confirmar con operador",
+    "priceSource": "https://trukamelo.net/a-partir-de-hoy-sitrabapu-aumenta-el-precio-en-sus-pasajes/"
   },
   {
     "from": "Santo Domingo",
@@ -209,8 +215,10 @@ window.routeData = [
     "operator": "APTPRA",
     "source": "https://www.reservabus.com/autobus-de-higuey-a-san-pedro-de-macoris",
     "fare": null,
-    "checked": "2026-11-30",
-    "status": "third-party"
+    "checked": "2026-12-20",
+    "status": "third-party",
+    "note": "05/2026: confirmar con operador",
+    "priceSource": "https://atardecer.com.do/aumenta-100-pesos-el-pasaje-del-transporte-de-higuey-santo-domingo/"
   },
   {
     "from": "San Pedro de Macorís",
@@ -218,8 +226,10 @@ window.routeData = [
     "operator": "APTPRA",
     "source": "https://www.reservabus.com/autobus-de-san-pedro-de-macoris-a-higuey",
     "fare": null,
-    "checked": "2026-11-30",
-    "status": "third-party"
+    "checked": "2026-12-20",
+    "status": "third-party",
+    "note": "05/2026: confirmar con operador",
+    "priceSource": "https://atardecer.com.do/aumenta-100-pesos-el-pasaje-del-transporte-de-higuey-santo-domingo/"
   },
   {
     "from": "Higüey",
@@ -227,8 +237,10 @@ window.routeData = [
     "operator": "APTPRA",
     "source": "https://www.guagualine.com/en/operator/aptpra/",
     "fare": null,
-    "checked": "2026-11-30",
-    "status": "third-party"
+    "checked": "2026-12-20",
+    "status": "third-party",
+    "note": "RD$ 500 (05/2026) · confirmar con operador",
+    "priceSource": "https://atardecer.com.do/aumenta-100-pesos-el-pasaje-del-transporte-de-higuey-santo-domingo/"
   },
   {
     "from": "Santo Domingo",
@@ -236,7 +248,432 @@ window.routeData = [
     "operator": "APTPRA",
     "source": "https://www.guagualine.com/en/operator/aptpra/",
     "fare": null,
-    "checked": "2026-11-30",
+    "checked": "2026-12-20",
+    "status": "third-party",
+    "note": "RD$ 500 (05/2026) · confirmar con operador",
+    "priceSource": "https://quisqueyard.com.do/2026/05/26/suben-tarifas-de-autobuses-en-rutas-del-este-y-sur/"
+  },
+  {
+    "from": "Las Terrenas",
+    "to": "Santo Domingo",
+    "operator": "ASOTRAPUSA",
+    "source": "https://transporteensamana.com/listado/asotrapusa/",
+    "fare": 500,
+    "checked": "2026-12-20",
+    "status": "third-party",
+    "schedule": [
+      "05:00 07:00 09:00 11:00 14:00 15:30",
+      "05:00 07:00 09:00 11:00 14:00 15:30"
+    ],
+    "note": "confirmar con operador"
+  },
+  {
+    "from": "Santo Domingo",
+    "to": "Las Terrenas",
+    "operator": "ASOTRAPUSA",
+    "source": "https://transporteensamana.com/listado/asotrapusa/",
+    "fare": 500,
+    "checked": "2026-12-20",
+    "status": "third-party",
+    "schedule": [
+      "08:30 09:30 11:00 13:40 15:00 18:00",
+      "08:30 09:30 11:00 13:40 15:00 18:00"
+    ],
+    "note": "confirmar con operador"
+  },
+  {
+    "from": "Las Terrenas",
+    "to": "Nagua",
+    "operator": "ASOTRAPUSA",
+    "source": "https://transporteensamana.com/listado/asotrapusa/",
+    "fare": 200,
+    "checked": "2026-12-20",
+    "status": "third-party",
+    "schedule": [
+      "07:00 14:00",
+      "07:00 14:00"
+    ],
+    "note": "confirmar con operador"
+  },
+  {
+    "from": "Nagua",
+    "to": "Las Terrenas",
+    "operator": "ASOTRAPUSA",
+    "source": "https://transporteensamana.com/listado/asotrapusa/",
+    "fare": 200,
+    "checked": "2026-12-20",
+    "status": "third-party",
+    "schedule": [
+      "11:00 17:00",
+      "11:00 17:00"
+    ],
+    "note": "confirmar con operador"
+  },
+  {
+    "from": "Las Terrenas",
+    "to": "Santiago",
+    "operator": "ASOTRAPUSA",
+    "source": "https://transporteensamana.com/listado/asotrapusa/",
+    "fare": 500,
+    "checked": "2026-12-20",
+    "status": "third-party",
+    "schedule": [
+      "06:15 08:15 12:45",
+      "06:15 08:15 12:45"
+    ],
+    "note": "confirmar con operador"
+  },
+  {
+    "from": "Santiago",
+    "to": "Las Terrenas",
+    "operator": "ASOTRAPUSA",
+    "source": "https://transporteensamana.com/listado/asotrapusa/",
+    "fare": 500,
+    "checked": "2026-12-20",
+    "status": "third-party",
+    "schedule": [
+      "06:45 11:30 15:00",
+      "06:45 11:30 15:00"
+    ],
+    "note": "confirmar con operador"
+  },
+  {
+    "from": "Las Terrenas",
+    "to": "San Francisco de Macorís",
+    "operator": "ASOTRAPUSA",
+    "source": "https://transporteensamana.com/listado/asotrapusa/",
+    "fare": 350,
+    "checked": "2026-12-20",
+    "status": "third-party",
+    "schedule": [
+      "06:15 08:15 12:45",
+      "06:15 08:15 12:45"
+    ],
+    "note": "confirmar con operador"
+  },
+  {
+    "from": "San Francisco de Macorís",
+    "to": "Las Terrenas",
+    "operator": "ASOTRAPUSA",
+    "source": "https://transporteensamana.com/listado/asotrapusa/",
+    "fare": 350,
+    "checked": "2026-12-20",
+    "status": "third-party",
+    "schedule": [
+      "08:20 13:05 16:20",
+      "08:20 13:05 16:20"
+    ],
+    "note": "confirmar con operador"
+  },
+  {
+    "from": "Las Terrenas",
+    "to": "Puerto Plata",
+    "operator": "ASOTRAPUSA",
+    "source": "https://transporteensamana.com/listado/asotrapusa/",
+    "fare": 500,
+    "checked": "2026-12-20",
+    "status": "third-party",
+    "schedule": [
+      "06:30",
+      "06:30"
+    ],
+    "note": "confirmar con operador"
+  },
+  {
+    "from": "Puerto Plata",
+    "to": "Las Terrenas",
+    "operator": "ASOTRAPUSA",
+    "source": "https://transporteensamana.com/listado/asotrapusa/",
+    "fare": 500,
+    "checked": "2026-12-20",
+    "status": "third-party",
+    "schedule": [
+      "13:00",
+      "13:00"
+    ],
+    "note": "confirmar con operador"
+  },
+  {
+    "from": "Santo Domingo",
+    "to": "Samaná",
+    "operator": "ASOTRAPUSA",
+    "source": "https://transporteensamana.com/listado/asotrapusa/",
+    "fare": null,
+    "checked": "2026-12-20",
+    "status": "third-party",
+    "note": "RD$ 500 (05/2026) · confirmar con operador",
+    "priceSource": "https://quisqueyard.com.do/2026/05/26/suben-tarifas-de-autobuses-en-rutas-del-este-y-sur/"
+  },
+  {
+    "from": "Santo Domingo",
+    "to": "Las Galeras",
+    "operator": "ASOTRAPUSA",
+    "source": "https://transporteensamana.com/listado/asotrapusa/",
+    "fare": null,
+    "checked": "2026-12-20",
+    "status": "third-party",
+    "note": "RD$ 600 (05/2026) · confirmar con operador",
+    "priceSource": "https://quisqueyard.com.do/2026/05/26/suben-tarifas-de-autobuses-en-rutas-del-este-y-sur/"
+  },
+  {
+    "from": "Miches",
+    "to": "Santo Domingo",
+    "operator": "SITRAMICHES",
+    "source": "https://www.sismap.gob.do/Municipal/uploads/evidencias/638962948371562778-Plan-Desarrollo-Municipal-Ayto.-Miches-2025-2028.pdf#page=70",
+    "fare": null,
+    "checked": "2026-12-20",
+    "status": "third-party"
+  },
+  {
+    "from": "Santo Domingo",
+    "to": "Miches",
+    "operator": "SITRAMICHES",
+    "source": "https://www.sismap.gob.do/Municipal/uploads/evidencias/638962948371562778-Plan-Desarrollo-Municipal-Ayto.-Miches-2025-2028.pdf#page=70",
+    "fare": null,
+    "checked": "2026-12-20",
+    "status": "third-party"
+  },
+  {
+    "from": "Miches",
+    "to": "Higüey",
+    "operator": "SITRAHIMI",
+    "source": "https://www.sismap.gob.do/Municipal/uploads/evidencias/638962948371562778-Plan-Desarrollo-Municipal-Ayto.-Miches-2025-2028.pdf#page=70",
+    "fare": null,
+    "checked": "2026-12-20",
+    "status": "third-party"
+  },
+  {
+    "from": "Higüey",
+    "to": "Miches",
+    "operator": "SITRAHIMI",
+    "source": "https://www.sismap.gob.do/Municipal/uploads/evidencias/638962948371562778-Plan-Desarrollo-Municipal-Ayto.-Miches-2025-2028.pdf#page=70",
+    "fare": null,
+    "checked": "2026-12-20",
+    "status": "third-party"
+  },
+  {
+    "from": "Miches",
+    "to": "Punta Cana",
+    "operator": "SITRAHIMI",
+    "source": "https://www.sismap.gob.do/Municipal/uploads/evidencias/638962948371562778-Plan-Desarrollo-Municipal-Ayto.-Miches-2025-2028.pdf#page=70",
+    "fare": null,
+    "checked": "2026-12-20",
+    "status": "third-party"
+  },
+  {
+    "from": "Punta Cana",
+    "to": "Miches",
+    "operator": "SITRAHIMI",
+    "source": "https://www.sismap.gob.do/Municipal/uploads/evidencias/638962948371562778-Plan-Desarrollo-Municipal-Ayto.-Miches-2025-2028.pdf#page=70",
+    "fare": null,
+    "checked": "2026-12-20",
+    "status": "third-party"
+  },
+  {
+    "from": "Miches",
+    "to": "El Seibo",
+    "operator": "Sindicato Miches–El Seibo",
+    "source": "https://www.sismap.gob.do/Municipal/uploads/evidencias/638962948371562778-Plan-Desarrollo-Municipal-Ayto.-Miches-2025-2028.pdf#page=70",
+    "fare": null,
+    "checked": "2026-12-20",
+    "status": "third-party"
+  },
+  {
+    "from": "El Seibo",
+    "to": "Miches",
+    "operator": "Sindicato Miches–El Seibo",
+    "source": "https://www.sismap.gob.do/Municipal/uploads/evidencias/638962948371562778-Plan-Desarrollo-Municipal-Ayto.-Miches-2025-2028.pdf#page=70",
+    "fare": null,
+    "checked": "2026-12-20",
+    "status": "third-party"
+  },
+  {
+    "from": "Miches",
+    "to": "Sabana de la Mar",
+    "operator": "Sindicato Miches–Sabana de la Mar",
+    "source": "https://www.sismap.gob.do/Municipal/uploads/evidencias/638962948371562778-Plan-Desarrollo-Municipal-Ayto.-Miches-2025-2028.pdf#page=70",
+    "fare": null,
+    "checked": "2026-12-20",
+    "status": "third-party"
+  },
+  {
+    "from": "Sabana de la Mar",
+    "to": "Miches",
+    "operator": "Sindicato Miches–Sabana de la Mar",
+    "source": "https://www.sismap.gob.do/Municipal/uploads/evidencias/638962948371562778-Plan-Desarrollo-Municipal-Ayto.-Miches-2025-2028.pdf#page=70",
+    "fare": null,
+    "checked": "2026-12-20",
+    "status": "third-party"
+  },
+  {
+    "from": "El Seibo",
+    "to": "Santo Domingo",
+    "operator": "ASOTRASEY",
+    "source": "https://sismap.gob.do/Municipal/uploads/evidencias/638745386668544658-2.02_7-12_PMD-del-Ayto.-El-Seibo-2023-2027.pdf#page=108",
+    "fare": null,
+    "checked": "2026-12-20",
+    "status": "third-party",
+    "note": "RD$ 350 (PMD 2023–2027) · confirmar con operador"
+  },
+  {
+    "from": "El Seibo",
+    "to": "San Pedro de Macorís",
+    "operator": "Guagua local",
+    "source": "https://sismap.gob.do/Municipal/uploads/evidencias/638745386668544658-2.02_7-12_PMD-del-Ayto.-El-Seibo-2023-2027.pdf#page=108",
+    "fare": null,
+    "checked": "2026-12-20",
+    "status": "third-party",
+    "note": "RD$ 200 (PMD 2023–2027) · confirmar con operador"
+  },
+  {
+    "from": "El Seibo",
+    "to": "Hato Mayor",
+    "operator": "Sindicato de Choferes Independiente Seibano",
+    "source": "https://sismap.gob.do/Municipal/uploads/evidencias/638745386668544658-2.02_7-12_PMD-del-Ayto.-El-Seibo-2023-2027.pdf#page=108",
+    "fare": null,
+    "checked": "2026-12-20",
+    "status": "third-party",
+    "note": "RD$ 75 (PMD 2023–2027) · confirmar con operador"
+  },
+  {
+    "from": "El Seibo",
+    "to": "La Romana",
+    "operator": "ASOTRASEY",
+    "source": "https://sismap.gob.do/Municipal/uploads/evidencias/638745386668544658-2.02_7-12_PMD-del-Ayto.-El-Seibo-2023-2027.pdf#page=108",
+    "fare": null,
+    "checked": "2026-12-20",
+    "status": "third-party",
+    "note": "RD$ 150 (PMD 2023–2027) · confirmar con operador"
+  },
+  {
+    "from": "El Seibo",
+    "to": "Higüey",
+    "operator": "ASOTRASEY",
+    "source": "https://sismap.gob.do/Municipal/uploads/evidencias/638745386668544658-2.02_7-12_PMD-del-Ayto.-El-Seibo-2023-2027.pdf#page=108",
+    "fare": null,
+    "checked": "2026-12-20",
+    "status": "third-party",
+    "note": "RD$ 150 (PMD 2023–2027) · confirmar con operador"
+  },
+  {
+    "from": "Higüey",
+    "to": "Bávaro (Friusa)",
+    "operator": "SITRABAPU",
+    "source": "https://trukamelo.net/a-partir-de-hoy-sitrabapu-aumenta-el-precio-en-sus-pasajes/",
+    "fare": null,
+    "checked": "2026-12-20",
+    "status": "third-party",
+    "note": "RD$ 185 (03/2025) · confirmar con operador"
+  },
+  {
+    "from": "Bávaro (Friusa)",
+    "to": "Higüey",
+    "operator": "SITRABAPU",
+    "source": "https://www.puntacanatravelblog.com/general-information-faq/public-transport-in-punta-cana/",
+    "fare": null,
+    "checked": "2026-12-20",
+    "status": "third-party"
+  },
+  {
+    "from": "Higüey",
+    "to": "Verón",
+    "operator": "SITRABAPU",
+    "source": "https://trukamelo.net/a-partir-de-hoy-sitrabapu-aumenta-el-precio-en-sus-pasajes/",
+    "fare": null,
+    "checked": "2026-12-20",
+    "status": "third-party",
+    "note": "RD$ 135 (03/2025) · confirmar con operador"
+  },
+  {
+    "from": "Verón",
+    "to": "Higüey",
+    "operator": "SITRABAPU",
+    "source": "https://www.puntacanatravelblog.com/general-information-faq/public-transport-in-punta-cana/",
+    "fare": null,
+    "checked": "2026-12-20",
+    "status": "third-party"
+  },
+  {
+    "from": "Verón",
+    "to": "Bávaro (Friusa)",
+    "operator": "SITRABAPU",
+    "source": "https://trukamelo.net/a-partir-de-hoy-sitrabapu-aumenta-el-precio-en-sus-pasajes/",
+    "fare": null,
+    "checked": "2026-12-20",
+    "status": "third-party",
+    "note": "RD$ 95 (03/2025) · confirmar con operador"
+  },
+  {
+    "from": "Higüey",
+    "to": "Bávaro (Friusa)",
+    "operator": "SITRABAPU Expreso",
+    "source": "https://trukamelo.net/a-partir-de-hoy-sitrabapu-aumenta-el-precio-en-sus-pasajes/",
+    "fare": null,
+    "checked": "2026-12-20",
+    "status": "third-party",
+    "note": "RD$ 205 (03/2025) · confirmar con operador"
+  },
+  {
+    "from": "Higüey",
+    "to": "Aeropuerto Punta Cana",
+    "operator": "Guagua local",
+    "source": "https://www.puntacanatravelblog.com/general-information-faq/public-transport-in-punta-cana/",
+    "fare": null,
+    "checked": "2026-12-20",
+    "status": "third-party"
+  },
+  {
+    "from": "Higüey",
+    "to": "Cabeza de Toro",
+    "operator": "Guagua local",
+    "source": "https://www.puntacanatravelblog.com/general-information-faq/public-transport-in-punta-cana/",
+    "fare": null,
+    "checked": "2026-12-20",
+    "status": "third-party"
+  },
+  {
+    "from": "Higüey",
+    "to": "Arena Gorda",
+    "operator": "Guagua local",
+    "source": "https://www.puntacanatravelblog.com/general-information-faq/public-transport-in-punta-cana/",
+    "fare": null,
+    "checked": "2026-12-20",
+    "status": "third-party"
+  },
+  {
+    "from": "Higüey",
+    "to": "Uvero Alto",
+    "operator": "Guagua local",
+    "source": "https://www.puntacanatravelblog.com/general-information-faq/public-transport-in-punta-cana/",
+    "fare": null,
+    "checked": "2026-12-20",
+    "status": "third-party"
+  },
+  {
+    "from": "Higüey",
+    "to": "La Romana",
+    "operator": "Guagua local",
+    "source": "https://www.puntacanatravelblog.com/general-information-faq/public-transport-in-punta-cana/",
+    "fare": null,
+    "checked": "2026-12-20",
+    "status": "third-party"
+  },
+  {
+    "from": "Higüey",
+    "to": "Bayahíbe",
+    "operator": "Guagua local",
+    "source": "https://www.puntacanatravelblog.com/general-information-faq/public-transport-in-punta-cana/",
+    "fare": null,
+    "checked": "2026-12-20",
+    "status": "third-party"
+  },
+  {
+    "from": "Higüey",
+    "to": "El Seibo",
+    "operator": "Guagua local",
+    "source": "https://www.puntacanatravelblog.com/general-information-faq/public-transport-in-punta-cana/",
+    "fare": null,
+    "checked": "2026-12-20",
     "status": "third-party"
   }
 ];
