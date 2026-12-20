@@ -1,3 +1,4 @@
+import {refreshExtra,watchManualSources} from './refresh-extra.mjs';
 import {readFileSync,writeFileSync} from 'node:fs';
 export const source='https://www.metroserviciosturisticos.com/horarios';
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
@@ -20,8 +21,15 @@ return [...fares].map(([key,r])=>{const s=schedules.get(key);if(!s||s.days.some(
 }
 export function mergeMetro(old,fresh,date){const key=r=>norm(r.from)+'|'+norm(r.to);const next=new Map(fresh.map(r=>[key(r),r]));for(const r of old.filter(r=>r.operator==='Metro'))if(!next.has(key(r)))throw Error('Previously known route missing; review required: '+key(r));const previous=new Map(old.filter(r=>r.operator==='Metro').map(r=>[key(r),r]));return [...fresh.map(r=>({...r,...(previous.get(key(r))?.note?{note:previous.get(key(r)).note}:{}),checked:date})),...old.filter(r=>r.operator!=='Metro')]}
 if(process.argv[1]?.endsWith('/refresh-metro.mjs')){
-const response=await fetch(source,{signal:AbortSignal.timeout(25000)});if(!response.ok)throw Error('HTTP '+response.status);
-const html=await response.text();const old=JSON.parse(readFileSync('public/routes-data.js','utf8').replace(/^window.routeData = /,'').replace(/;\s*$/,''));
-const fresh=mergeMetro(old,parseMetro(html),new Date().toISOString().slice(0,10));
-writeFileSync('public/routes-data.js','window.routeData = '+JSON.stringify(fresh,null,2)+';\n');
+ const file='public/routes-data.js',date=new Date().toISOString().slice(0,10);
+ let records=JSON.parse(readFileSync(file,'utf8').replace(/^window.routeData = /,'').replace(/;\s*$/,''));
+ const warnings=[];
+ try{const response=await fetch(source,{signal:AbortSignal.timeout(25000)});if(!response.ok)throw Error('HTTP '+response.status);records=mergeMetro(records,parseMetro(await response.text()),date)}catch(e){records=records.map(r=>r.operator==='Metro'?{...r,refreshState:'failed'}:r);warnings.push('Metro: '+e.message)}
+ const extra=await refreshExtra(records,date);records=extra.records;warnings.push(...extra.warnings);
+ if(process.env.GITHUB_EVENT_NAME!=='pull_request'){
+ const manual=await watchManualSources(records,date);records=manual.records;warnings.push(...manual.warnings);
+ }
+ for(const warning of warnings)console.warn('::warning::'+warning.replace(/[\r\n]/g,' '));
+ writeFileSync(file,'window.routeData = '+JSON.stringify(records,null,2)+';\n');
+ console.log('Transport sources checked; '+records.length+' routes, '+warnings.length+' warnings.');
 }
