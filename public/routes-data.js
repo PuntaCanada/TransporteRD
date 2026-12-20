@@ -10,7 +10,8 @@ window.routeData = [
       "07:00 09:00 10:00 11:00 12:30 14:00 16:00 17:00 19:00"
     ],
     "extra": null,
-    "checked": "2026-12-19"
+    "checked": "2026-12-19",
+    "refreshState": "failed"
   },
   {
     "from": "Santo Domingo",
@@ -23,7 +24,8 @@ window.routeData = [
       "07:00 09:00 11:00 14:00 16:00 17:00 19:00"
     ],
     "extra": null,
-    "checked": "2026-12-19"
+    "checked": "2026-12-19",
+    "refreshState": "failed"
   },
   {
     "from": "Santo Domingo",
@@ -36,7 +38,8 @@ window.routeData = [
       "07:00 11:00 14:00 16:00"
     ],
     "extra": null,
-    "checked": "2026-12-19"
+    "checked": "2026-12-19",
+    "refreshState": "failed"
   },
   {
     "from": "Santiago",
@@ -49,7 +52,8 @@ window.routeData = [
       "07:00 08:40 10:40 12:40 14:30 15:40 16:40 17:40 20:00"
     ],
     "extra": "06:00 (De lunes a viernes)",
-    "checked": "2026-12-19"
+    "checked": "2026-12-19",
+    "refreshState": "failed"
   },
   {
     "from": "Santiago",
@@ -62,7 +66,8 @@ window.routeData = [
       "09:20 11:20 13:20 16:20 18:20 19:20 21:15"
     ],
     "extra": null,
-    "checked": "2026-12-19"
+    "checked": "2026-12-19",
+    "refreshState": "failed"
   },
   {
     "from": "Santiago",
@@ -75,7 +80,8 @@ window.routeData = [
       "09:20 11:20 13:20 16:20 18:20"
     ],
     "extra": null,
-    "checked": "2026-12-19"
+    "checked": "2026-12-19",
+    "refreshState": "failed"
   },
   {
     "from": "Puerto Plata",
@@ -89,7 +95,8 @@ window.routeData = [
     ],
     "extra": null,
     "note": "15:00: confirmar con operador",
-    "checked": "2026-12-19"
+    "checked": "2026-12-19",
+    "refreshState": "failed"
   },
   {
     "from": "Puerto Plata",
@@ -103,7 +110,8 @@ window.routeData = [
     ],
     "extra": null,
     "note": "15:00: confirmar con operador",
-    "checked": "2026-12-19"
+    "checked": "2026-12-19",
+    "refreshState": "failed"
   },
   {
     "from": "Sosúa",
@@ -116,7 +124,8 @@ window.routeData = [
       "10:00 13:00 14:00 17:30"
     ],
     "extra": "15:00 (De viernes a Domingo)",
-    "checked": "2026-12-19"
+    "checked": "2026-12-19",
+    "refreshState": "failed"
   },
   {
     "from": "Sosúa",
@@ -129,7 +138,8 @@ window.routeData = [
       "10:00 13:00 14:00 17:30"
     ],
     "extra": "15:00 (De viernes a Domingo)",
-    "checked": "2026-12-19"
+    "checked": "2026-12-19",
+    "refreshState": "failed"
   },
   {
     "from": "Santo Domingo",
@@ -140,7 +150,21 @@ window.routeData = [
     "checked": "2026-12-20",
     "status": "third-party",
     "note": "FAQ: RD$ 400 · APTPRA (05/2026): RD$ 600 · confirmar con operador",
-    "priceSource": "https://quisqueyard.com.do/2026/05/26/suben-tarifas-de-autobuses-en-rutas-del-este-y-sur/"
+    "priceSource": "https://quisqueyard.com.do/2026/05/26/suben-tarifas-de-autobuses-en-rutas-del-este-y-sur/",
+    "sourceChecks": {
+      "source": {
+        "date": "2026-12-20",
+        "hash": "ab1560fe2de14719e441e63192968fcf221553363345611b3887c374e6a9b73e",
+        "state": "reachable",
+        "needsReview": false
+      },
+      "priceSource": {
+        "date": "2026-12-20",
+        "hash": "ab1560fe2de14719e441e63192968fcf221553363345611b3887c374e6a9b73e",
+        "state": "reachable",
+        "needsReview": false
+      }
+    }
   },
   {
     "from": "Bávaro / Punta Cana",
@@ -151,7 +175,21 @@ window.routeData = [
     "checked": "2026-12-20",
     "status": "third-party",
     "note": "FAQ: RD$ 400 · 03/2025: RD$ 500 · confirmar con operador",
-    "priceSource": "https://trukamelo.net/a-partir-de-hoy-sitrabapu-aumenta-el-precio-en-sus-pasajes/"
+    "priceSource": "https://trukamelo.net/a-partir-de-hoy-sitrabapu-aumenta-el-precio-en-sus-pasajes/",
+    "sourceChecks": {
+      "source": {
+        "date": "2026-12-20",
+        "hash": "ab1560fe2de14719e441e63192968fcf221553363345611b3887c374e6a9b73e",
+        "state": "reachable",
+        "needsReview": false
+      },
+      "priceSource": {
+        "date": "2026-12-20",
+        "hash": "ba9851ddac9382b39c34f3ea8f2f08cae068ff6a100e4992ed5c30bf8deeb04e",
+        "state": "reachable",
+        "needsReview": false
+      }
+    }
   },
   {
     "from": "Santo Domingo",
@@ -159,7 +197,15 @@ window.routeData = [
     "operator": "AETRA BUS",
     "source": "https://aetra.com.do/",
     "fare": null,
-    "checked": null
+    "checked": null,
+    "sourceChecks": {
+      "source": {
+        "date": "2026-12-20",
+        "hash": "a0921c1c5ad7c69c321376e29a2e2782396371d34d44fe5556b056accaa83697",
+        "state": "reachable",
+        "needsReview": false
+      }
+    }
   },
   {
     "from": "Santiago",
@@ -167,7 +213,15 @@ window.routeData = [
     "operator": "AETRA BUS",
     "source": "https://aetra.com.do/",
     "fare": null,
-    "checked": null
+    "checked": null,
+    "sourceChecks": {
+      "source": {
+        "date": "2026-12-20",
+        "hash": "a0921c1c5ad7c69c321376e29a2e2782396371d34d44fe5556b056accaa83697",
+        "state": "reachable",
+        "needsReview": false
+      }
+    }
   },
   {
     "from": "Higüey",
@@ -178,7 +232,21 @@ window.routeData = [
     "checked": "2026-12-20",
     "status": "third-party",
     "note": "05/2026: confirmar con operador",
-    "priceSource": "https://atardecer.com.do/aumenta-100-pesos-el-pasaje-del-transporte-de-higuey-santo-domingo/"
+    "priceSource": "https://atardecer.com.do/aumenta-100-pesos-el-pasaje-del-transporte-de-higuey-santo-domingo/",
+    "sourceChecks": {
+      "source": {
+        "date": "2026-12-20",
+        "hash": "ab1560fe2de14719e441e63192968fcf221553363345611b3887c374e6a9b73e",
+        "state": "reachable",
+        "needsReview": false
+      },
+      "priceSource": {
+        "date": "2026-12-20",
+        "hash": "91badfccc408c7f7d86a345a5053bc460c1fa5ec039d841c038130b09a85d001",
+        "state": "reachable",
+        "needsReview": false
+      }
+    }
   },
   {
     "from": "San Pedro de Macorís",
@@ -189,7 +257,21 @@ window.routeData = [
     "checked": "2026-12-20",
     "status": "third-party",
     "note": "05/2026: confirmar con operador",
-    "priceSource": "https://atardecer.com.do/aumenta-100-pesos-el-pasaje-del-transporte-de-higuey-santo-domingo/"
+    "priceSource": "https://atardecer.com.do/aumenta-100-pesos-el-pasaje-del-transporte-de-higuey-santo-domingo/",
+    "sourceChecks": {
+      "source": {
+        "date": "2026-12-20",
+        "hash": "ab1560fe2de14719e441e63192968fcf221553363345611b3887c374e6a9b73e",
+        "state": "reachable",
+        "needsReview": false
+      },
+      "priceSource": {
+        "date": "2026-12-20",
+        "hash": "91badfccc408c7f7d86a345a5053bc460c1fa5ec039d841c038130b09a85d001",
+        "state": "reachable",
+        "needsReview": false
+      }
+    }
   },
   {
     "from": "Higüey",
@@ -200,7 +282,21 @@ window.routeData = [
     "checked": "2026-12-20",
     "status": "third-party",
     "note": "RD$ 500 (05/2026) · confirmar con operador",
-    "priceSource": "https://atardecer.com.do/aumenta-100-pesos-el-pasaje-del-transporte-de-higuey-santo-domingo/"
+    "priceSource": "https://atardecer.com.do/aumenta-100-pesos-el-pasaje-del-transporte-de-higuey-santo-domingo/",
+    "sourceChecks": {
+      "source": {
+        "date": "2026-12-20",
+        "hash": "b9d638dc04e1298718c38320b0f27b2a60d8ccf05f571774568138d44947ec95",
+        "state": "reachable",
+        "needsReview": false
+      },
+      "priceSource": {
+        "date": "2026-12-20",
+        "hash": "91badfccc408c7f7d86a345a5053bc460c1fa5ec039d841c038130b09a85d001",
+        "state": "reachable",
+        "needsReview": false
+      }
+    }
   },
   {
     "from": "Santo Domingo",
@@ -211,7 +307,21 @@ window.routeData = [
     "checked": "2026-12-20",
     "status": "third-party",
     "note": "RD$ 500 (05/2026) · confirmar con operador",
-    "priceSource": "https://quisqueyard.com.do/2026/05/26/suben-tarifas-de-autobuses-en-rutas-del-este-y-sur/"
+    "priceSource": "https://quisqueyard.com.do/2026/05/26/suben-tarifas-de-autobuses-en-rutas-del-este-y-sur/",
+    "sourceChecks": {
+      "source": {
+        "date": "2026-12-20",
+        "hash": "b9d638dc04e1298718c38320b0f27b2a60d8ccf05f571774568138d44947ec95",
+        "state": "reachable",
+        "needsReview": false
+      },
+      "priceSource": {
+        "date": "2026-12-20",
+        "hash": "ab1560fe2de14719e441e63192968fcf221553363345611b3887c374e6a9b73e",
+        "state": "reachable",
+        "needsReview": false
+      }
+    }
   },
   {
     "from": "Las Terrenas",
@@ -362,7 +472,15 @@ window.routeData = [
     "checked": "2026-12-20",
     "status": "third-party",
     "note": "RD$ 500 (05/2026) · confirmar con operador",
-    "priceSource": "https://quisqueyard.com.do/2026/05/26/suben-tarifas-de-autobuses-en-rutas-del-este-y-sur/"
+    "priceSource": "https://quisqueyard.com.do/2026/05/26/suben-tarifas-de-autobuses-en-rutas-del-este-y-sur/",
+    "sourceChecks": {
+      "priceSource": {
+        "date": "2026-12-20",
+        "hash": "ab1560fe2de14719e441e63192968fcf221553363345611b3887c374e6a9b73e",
+        "state": "reachable",
+        "needsReview": false
+      }
+    }
   },
   {
     "from": "Santo Domingo",
@@ -373,7 +491,15 @@ window.routeData = [
     "checked": "2026-12-20",
     "status": "third-party",
     "note": "RD$ 600 (05/2026) · confirmar con operador",
-    "priceSource": "https://quisqueyard.com.do/2026/05/26/suben-tarifas-de-autobuses-en-rutas-del-este-y-sur/"
+    "priceSource": "https://quisqueyard.com.do/2026/05/26/suben-tarifas-de-autobuses-en-rutas-del-este-y-sur/",
+    "sourceChecks": {
+      "priceSource": {
+        "date": "2026-12-20",
+        "hash": "ab1560fe2de14719e441e63192968fcf221553363345611b3887c374e6a9b73e",
+        "state": "reachable",
+        "needsReview": false
+      }
+    }
   },
   {
     "from": "Miches",
@@ -523,7 +649,15 @@ window.routeData = [
     "fare": null,
     "checked": "2026-12-20",
     "status": "third-party",
-    "note": "RD$ 185 (03/2025) · confirmar con operador"
+    "note": "RD$ 185 (03/2025) · confirmar con operador",
+    "sourceChecks": {
+      "source": {
+        "date": "2026-12-20",
+        "hash": "ba9851ddac9382b39c34f3ea8f2f08cae068ff6a100e4992ed5c30bf8deeb04e",
+        "state": "reachable",
+        "needsReview": false
+      }
+    }
   },
   {
     "from": "Bávaro (Friusa)",
@@ -542,7 +676,15 @@ window.routeData = [
     "fare": null,
     "checked": "2026-12-20",
     "status": "third-party",
-    "note": "RD$ 135 (03/2025) · confirmar con operador"
+    "note": "RD$ 135 (03/2025) · confirmar con operador",
+    "sourceChecks": {
+      "source": {
+        "date": "2026-12-20",
+        "hash": "ba9851ddac9382b39c34f3ea8f2f08cae068ff6a100e4992ed5c30bf8deeb04e",
+        "state": "reachable",
+        "needsReview": false
+      }
+    }
   },
   {
     "from": "Verón",
@@ -561,7 +703,15 @@ window.routeData = [
     "fare": null,
     "checked": "2026-12-20",
     "status": "third-party",
-    "note": "RD$ 95 (03/2025) · confirmar con operador"
+    "note": "RD$ 95 (03/2025) · confirmar con operador",
+    "sourceChecks": {
+      "source": {
+        "date": "2026-12-20",
+        "hash": "ba9851ddac9382b39c34f3ea8f2f08cae068ff6a100e4992ed5c30bf8deeb04e",
+        "state": "reachable",
+        "needsReview": false
+      }
+    }
   },
   {
     "from": "Higüey",
@@ -571,7 +721,15 @@ window.routeData = [
     "fare": null,
     "checked": "2026-12-20",
     "status": "third-party",
-    "note": "RD$ 205 (03/2025) · confirmar con operador"
+    "note": "RD$ 205 (03/2025) · confirmar con operador",
+    "sourceChecks": {
+      "source": {
+        "date": "2026-12-20",
+        "hash": "ba9851ddac9382b39c34f3ea8f2f08cae068ff6a100e4992ed5c30bf8deeb04e",
+        "state": "reachable",
+        "needsReview": false
+      }
+    }
   },
   {
     "from": "Higüey",
