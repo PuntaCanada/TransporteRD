@@ -17,6 +17,14 @@ const translateDetail=(text,i)=>{const dictionary={
 };let t=String(text);for(const [key,values] of Object.entries(dictionary))t=t.replace(key,values[i]);return t};
 function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e}
 function updateCities(){for(const [key,id] of [['from','origin-cities'],['to','destination-cities']]){const cities=[...new Set(routes.map(r=>r[key]))].sort((a,b)=>a.localeCompare(b,'es'));document.getElementById(id).replaceChildren(...cities.map(city=>{const opt=el('option');opt.value=city;return opt}))}}
+const extraRouteLabels=[
+['Fahrplan für','Terminal','Kein aktueller Tagesfahrplan – beim Betreiber prüfen','Quelle geändert – Angaben erneut prüfen','Quelle/Aktualisierung derzeit nicht verfügbar – letzte Daten beibehalten'],
+['Horario para','Terminal','Sin horario vigente para la fecha – consulta al operador','La fuente cambió – vuelve a confirmar los datos','Fuente/actualización no disponible – se conservan los últimos datos'],
+['Timetable for','Terminal','No current dated timetable – check the operator','Source changed – recheck details','Source/update unavailable – last data retained'],
+['Horaires du','Terminal','Horaires datés indisponibles – consultez l’opérateur','La source a changé – vérifiez les données','Source/mise à jour indisponible – dernières données conservées'],
+['Horário para','Terminal','Sem horário atual para a data – consulte a operadora','Fonte alterada – confirme os dados','Fonte/atualização indisponível – últimos dados mantidos'],
+['Orari del','Terminal','Nessun orario attuale per la data – verifica con il gestore','Fonte modificata – verifica i dati','Fonte/aggiornamento non disponibile – ultimi dati conservati']
+];
 function render(){
 const i=Math.max(0,['de','es','en','fr','pt','it'].indexOf(document.documentElement.lang)),labels=routeLabels[i];
 document.getElementById('origin-label').textContent=labels[0];document.getElementById('destination-label').textContent=labels[1];f.setAttribute('aria-label',labels[0]);dest.setAttribute('aria-label',labels[1]);document.getElementById('swap-label').textContent=labels[13];document.getElementById('swap-routes').setAttribute('aria-label',labels[14]);
@@ -24,11 +32,11 @@ const matches=routes.filter(r=>norm(r.from).includes(norm(f.value))&&norm(r.to).
 document.getElementById('result-status').textContent=routesAvailable?matches.length+' / '+routes.length+' '+labels[11]:'';
 if(!routesAvailable||!matches.length){resultRoot.replaceChildren(el('p','empty-state',routesAvailable?labels[10]:labels[12]));return}
 resultRoot.replaceChildren(...matches.map(r=>{
-const p=el('p','route-card');p.append(el('strong','route-title',r.from+' → '+r.to));
-const summary=el('span','route-summary');summary.append(el('span','',r.operator),el('span','route-fare',r.fare==null?labels[2]:'RD$ '+r.fare));p.append(summary);
-if(Array.isArray(r.schedule)&&r.schedule.length){for(const [j,t] of r.schedule.entries()){if(!t)continue;const line=el('span','route-time');line.append(el('b','',labels[3+j]||labels[7]),el('span','',t));p.append(line)}}
+const p=el('p','route-card');p.append(el('strong','route-title',r.from+' → '+r.to));const xl=extraRouteLabels[i];const todayDR=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Santo_Domingo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());const dated=[r.datedPrevious,r.dated].filter(d=>d&&d.date>=todayDR).sort((a,b)=>a.date.localeCompare(b.date));
+const summary=el('span','route-summary');summary.append(el('span','',r.operator));if(!dated.length)summary.append(el('span','route-fare',r.fare==null?labels[2]:'RD$ '+r.fare));p.append(summary);if(r.terminalFrom&&r.terminalTo)p.append(el('span','route-meta',xl[1]+': '+r.terminalFrom+' → '+r.terminalTo));
+if(dated.length){for(const d of dated){const line=el('span','route-time');line.append(el('b','',xl[0]+' '+d.date+' · RD$ '+d.min+(d.max!==d.min?'–'+d.max:'')),el('span','',d.byFare?.length?d.byFare.map(x=>'RD$ '+x.fare+': '+x.times).join(' · '):d.times));p.append(line)}}else if(r.dated){p.append(el('span','route-note',xl[2]))}else if(Array.isArray(r.schedule)&&r.schedule.length){for(const [j,t] of r.schedule.entries()){if(!t)continue;const line=el('span','route-time');line.append(el('b','',labels[3+j]||labels[7]),el('span','',t));p.append(line)}}
 else p.append(el('span','route-time',labels[9]));
-if(r.extra)p.append(el('span','route-note',labels[7]+': '+translateDetail(r.extra,i)));if(r.note)p.append(el('span','route-note',labels[8]+': '+translateDetail(r.note,i)));
+if(r.refreshState==='failed'||Object.values(r.sourceChecks||{}).some(c=>c.state==='unavailable'))p.append(el('span','route-note',xl[4]));if(Object.values(r.sourceChecks||{}).some(c=>c.state==='changed'||c.needsReview))p.append(el('span','route-note',xl[3]));if(r.extra)p.append(el('span','route-note',labels[7]+': '+translateDetail(r.extra,i)));if(r.note)p.append(el('span','route-note',labels[8]+': '+translateDetail(r.note,i)));
 const meta=el('span','route-meta'),a=el('a','',labels[5]);a.href=r.source;a.setAttribute('aria-label',labels[5]+': '+r.operator+' · '+r.from+' → '+r.to);meta.append(a);if(r.priceSource){const priceLink=el('a','',labels[5]+' (RD$)');priceLink.href=r.priceSource;priceLink.setAttribute('aria-label',labels[5]+' (RD$): '+r.from+' → '+r.to);meta.append(document.createTextNode(' · '),priceLink)}if(r.checked)meta.append(document.createTextNode(' · '+labels[6]+': '+r.checked));p.append(meta);
 p.append(el('small','route-meta',r.status==='third-party'?labels[15]:!r.checked?labels[16]:labels[17]));return p}));
 }
