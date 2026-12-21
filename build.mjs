@@ -9,7 +9,7 @@ const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&q
 const alternates=langs.map(l=>'<link rel="alternate" hreflang="'+l+'" href="'+(origin||'')+'/'+l+'/">').join('')+'<link rel="alternate" hreflang="x-default" href="'+(origin||'')+'/">';
 for(const [i,l] of langs.entries()){
 mkdirSync('public/'+l,{recursive:true});
-let page=html.replace('<html lang="es">','<html lang="'+l+'">').replace(/<title>.*?<\/title>/,'<title>'+esc(titles[i])+' | TransporteRD</title>').replace(/<meta name="description" content="[^"]*">/,'<meta name="description" content="'+esc(intros[i])+'">').replace(/(<h1 id="heading">).*?(<\/h1>)/,'$1'+esc(titles[i])+'$2').replace(/(<p id="intro">).*?(<\/p>)/,'$1'+esc(intros[i])+'$2').replace('</head>',alternates+(origin?'<link rel="canonical" href="'+origin+'/'+l+'/">':'')+'</head>').replace("apply(stored||navigator.language.slice(0,2))","apply('"+l+"')").replace("apply(s.value);","location.href='../'+s.value+'/';");
+let page=html.replace('<html lang="es">','<html lang="'+l+'">').replace(/<title>.*?<\/title>/,'<title>'+esc(titles[i])+' | TransporteRD</title>').replace(/<meta name="description" content="[^"]*">/,'<meta name="description" content="'+esc(intros[i])+'">').replace(/(<h1 id="heading">).*?(<\/h1>)/,'$1'+esc(titles[i])+'$2').replace(/(<p id="intro">).*?(<\/p>)/,'$1'+esc(intros[i])+'$2').replace(/<link rel="canonical" href="[^"]*">/,origin?'<link rel="canonical" href="'+origin+'/'+l+'/">':'').replace('</head>',alternates+'</head>').replace("apply(stored||'es')","apply('"+l+"')").replace("apply(s.value);","location.href='../'+s.value+'/';");
 writeFileSync('public/'+l+'/index.html',page);
 }
 writeFileSync('public/robots.txt','User-agent: *\nAllow: /\n'+(origin?'Sitemap: '+origin+'/sitemap.xml\n':''));
