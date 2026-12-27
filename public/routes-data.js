@@ -10,7 +10,7 @@ window.routeData = [
       "07:00 09:00 10:00 11:00 12:30 14:00 16:00 17:00 19:00"
     ],
     "extra": null,
-    "checked": "2026-12-26"
+    "checked": "2026-12-27"
   },
   {
     "from": "Santo Domingo",
@@ -23,7 +23,7 @@ window.routeData = [
       "07:00 09:00 11:00 14:00 16:00 17:00 19:00"
     ],
     "extra": null,
-    "checked": "2026-12-26"
+    "checked": "2026-12-27"
   },
   {
     "from": "Santo Domingo",
@@ -36,7 +36,7 @@ window.routeData = [
       "07:00 11:00 14:00 16:00"
     ],
     "extra": null,
-    "checked": "2026-12-26"
+    "checked": "2026-12-27"
   },
   {
     "from": "Santiago",
@@ -49,7 +49,7 @@ window.routeData = [
       "07:00 08:40 10:40 12:40 14:30 15:40 16:40 17:40 20:00"
     ],
     "extra": "06:00 (De lunes a viernes)",
-    "checked": "2026-12-26"
+    "checked": "2026-12-27"
   },
   {
     "from": "Santiago",
@@ -62,7 +62,7 @@ window.routeData = [
       "09:20 11:20 13:20 16:20 18:20 19:20 21:15"
     ],
     "extra": null,
-    "checked": "2026-12-26"
+    "checked": "2026-12-27"
   },
   {
     "from": "Santiago",
@@ -75,7 +75,7 @@ window.routeData = [
       "09:20 11:20 13:20 16:20 18:20"
     ],
     "extra": null,
-    "checked": "2026-12-26"
+    "checked": "2026-12-27"
   },
   {
     "from": "Puerto Plata",
@@ -89,7 +89,7 @@ window.routeData = [
     ],
     "extra": null,
     "note": "15:00: confirmar con operador",
-    "checked": "2026-12-26"
+    "checked": "2026-12-27"
   },
   {
     "from": "Puerto Plata",
@@ -103,7 +103,7 @@ window.routeData = [
     ],
     "extra": null,
     "note": "15:00: confirmar con operador",
-    "checked": "2026-12-26"
+    "checked": "2026-12-27"
   },
   {
     "from": "Sosúa",
@@ -116,7 +116,7 @@ window.routeData = [
       "10:00 13:00 14:00 17:30"
     ],
     "extra": "15:00 (De viernes a Domingo)",
-    "checked": "2026-12-26"
+    "checked": "2026-12-27"
   },
   {
     "from": "Sosúa",
@@ -129,7 +129,7 @@ window.routeData = [
       "10:00 13:00 14:00 17:30"
     ],
     "extra": "15:00 (De viernes a Domingo)",
-    "checked": "2026-12-26"
+    "checked": "2026-12-27"
   },
   {
     "from": "Santo Domingo",
@@ -143,16 +143,16 @@ window.routeData = [
     "priceSource": "https://quisqueyard.com.do/2026/05/26/suben-tarifas-de-autobuses-en-rutas-del-este-y-sur/",
     "sourceChecks": {
       "source": {
-        "date": "2026-12-20",
-        "hash": "ab1560fe2de14719e441e63192968fcf221553363345611b3887c374e6a9b73e",
-        "state": "reachable",
-        "needsReview": false
+        "date": "2026-12-27",
+        "hash": "1ef52b72db04b4e331f13893a806a338d74df2c256d000c0395059e3197090a2",
+        "state": "changed",
+        "needsReview": true
       },
       "priceSource": {
-        "date": "2026-12-20",
-        "hash": "ab1560fe2de14719e441e63192968fcf221553363345611b3887c374e6a9b73e",
-        "state": "reachable",
-        "needsReview": false
+        "date": "2026-12-27",
+        "hash": "1b3504bd10d7f5135ca542b1f1076ac89c8f63e8473c2bbf3e8db3e71a74edbe",
+        "state": "changed",
+        "needsReview": true
       }
     }
   },
@@ -168,16 +168,16 @@ window.routeData = [
     "priceSource": "https://trukamelo.net/a-partir-de-hoy-sitrabapu-aumenta-el-precio-en-sus-pasajes/",
     "sourceChecks": {
       "source": {
-        "date": "2026-12-20",
-        "hash": "ab1560fe2de14719e441e63192968fcf221553363345611b3887c374e6a9b73e",
-        "state": "reachable",
-        "needsReview": false
+        "date": "2026-12-27",
+        "hash": "1ef52b72db04b4e331f13893a806a338d74df2c256d000c0395059e3197090a2",
+        "state": "changed",
+        "needsReview": true
       },
       "priceSource": {
-        "date": "2026-12-20",
-        "hash": "ba9851ddac9382b39c34f3ea8f2f08cae068ff6a100e4992ed5c30bf8deeb04e",
-        "state": "reachable",
-        "needsReview": false
+        "date": "2026-12-27",
+        "hash": "f140226ac6fe030d37423fe5c300d1c45c043d885bbccfdb9f327800dca1c86b",
+        "state": "changed",
+        "needsReview": true
       }
     }
   },
@@ -190,7 +190,7 @@ window.routeData = [
     "checked": null,
     "sourceChecks": {
       "source": {
-        "date": "2026-12-20",
+        "date": "2026-12-27",
         "hash": "a0921c1c5ad7c69c321376e29a2e2782396371d34d44fe5556b056accaa83697",
         "state": "reachable",
         "needsReview": false
@@ -206,7 +206,7 @@ window.routeData = [
     "checked": null,
     "sourceChecks": {
       "source": {
-        "date": "2026-12-20",
+        "date": "2026-12-27",
         "hash": "a0921c1c5ad7c69c321376e29a2e2782396371d34d44fe5556b056accaa83697",
         "state": "reachable",
         "needsReview": false
@@ -225,16 +225,16 @@ window.routeData = [
     "priceSource": "https://atardecer.com.do/aumenta-100-pesos-el-pasaje-del-transporte-de-higuey-santo-domingo/",
     "sourceChecks": {
       "source": {
-        "date": "2026-12-20",
-        "hash": "ab1560fe2de14719e441e63192968fcf221553363345611b3887c374e6a9b73e",
-        "state": "reachable",
-        "needsReview": false
+        "date": "2026-12-27",
+        "hash": "2b35de31d4e4170d4f220155eea6e1e5ca6c963d0705077eb3b86da2a3a7a332",
+        "state": "changed",
+        "needsReview": true
       },
       "priceSource": {
-        "date": "2026-12-20",
-        "hash": "91badfccc408c7f7d86a345a5053bc460c1fa5ec039d841c038130b09a85d001",
-        "state": "reachable",
-        "needsReview": false
+        "date": "2026-12-27",
+        "hash": "542b7c223696437cc236fd6d579ee885d33b1e452a0259fb69b01490482d6517",
+        "state": "changed",
+        "needsReview": true
       }
     }
   },
@@ -250,16 +250,16 @@ window.routeData = [
     "priceSource": "https://atardecer.com.do/aumenta-100-pesos-el-pasaje-del-transporte-de-higuey-santo-domingo/",
     "sourceChecks": {
       "source": {
-        "date": "2026-12-20",
-        "hash": "ab1560fe2de14719e441e63192968fcf221553363345611b3887c374e6a9b73e",
-        "state": "reachable",
-        "needsReview": false
+        "date": "2026-12-27",
+        "hash": "2e6ea048ae8bfb6e38957ecf41a42d751e344195518ca13b6a5b77b254b4e49b",
+        "state": "changed",
+        "needsReview": true
       },
       "priceSource": {
-        "date": "2026-12-20",
-        "hash": "91badfccc408c7f7d86a345a5053bc460c1fa5ec039d841c038130b09a85d001",
-        "state": "reachable",
-        "needsReview": false
+        "date": "2026-12-27",
+        "hash": "542b7c223696437cc236fd6d579ee885d33b1e452a0259fb69b01490482d6517",
+        "state": "changed",
+        "needsReview": true
       }
     }
   },
@@ -275,16 +275,16 @@ window.routeData = [
     "priceSource": "https://atardecer.com.do/aumenta-100-pesos-el-pasaje-del-transporte-de-higuey-santo-domingo/",
     "sourceChecks": {
       "source": {
-        "date": "2026-12-20",
-        "hash": "b9d638dc04e1298718c38320b0f27b2a60d8ccf05f571774568138d44947ec95",
-        "state": "reachable",
-        "needsReview": false
+        "date": "2026-12-27",
+        "hash": "3808236fa912018b1645f3fa4e34282e6421f4c20348b0bcf9d81db45abf2e5f",
+        "state": "changed",
+        "needsReview": true
       },
       "priceSource": {
-        "date": "2026-12-20",
-        "hash": "91badfccc408c7f7d86a345a5053bc460c1fa5ec039d841c038130b09a85d001",
-        "state": "reachable",
-        "needsReview": false
+        "date": "2026-12-27",
+        "hash": "542b7c223696437cc236fd6d579ee885d33b1e452a0259fb69b01490482d6517",
+        "state": "changed",
+        "needsReview": true
       }
     }
   },
@@ -300,16 +300,16 @@ window.routeData = [
     "priceSource": "https://quisqueyard.com.do/2026/05/26/suben-tarifas-de-autobuses-en-rutas-del-este-y-sur/",
     "sourceChecks": {
       "source": {
-        "date": "2026-12-20",
-        "hash": "b9d638dc04e1298718c38320b0f27b2a60d8ccf05f571774568138d44947ec95",
-        "state": "reachable",
-        "needsReview": false
+        "date": "2026-12-27",
+        "hash": "3808236fa912018b1645f3fa4e34282e6421f4c20348b0bcf9d81db45abf2e5f",
+        "state": "changed",
+        "needsReview": true
       },
       "priceSource": {
-        "date": "2026-12-20",
-        "hash": "ab1560fe2de14719e441e63192968fcf221553363345611b3887c374e6a9b73e",
-        "state": "reachable",
-        "needsReview": false
+        "date": "2026-12-27",
+        "hash": "1b3504bd10d7f5135ca542b1f1076ac89c8f63e8473c2bbf3e8db3e71a74edbe",
+        "state": "changed",
+        "needsReview": true
       }
     }
   },
@@ -319,7 +319,7 @@ window.routeData = [
     "operator": "ASOTRAPUSA",
     "source": "https://transporteensamana.com/listado/asotrapusa/",
     "fare": 500,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "status": "third-party",
     "schedule": [
       "05:00 07:00 09:00 11:00 14:00 15:30",
@@ -333,7 +333,7 @@ window.routeData = [
     "operator": "ASOTRAPUSA",
     "source": "https://transporteensamana.com/listado/asotrapusa/",
     "fare": 500,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "status": "third-party",
     "schedule": [
       "08:30 09:30 11:00 13:40 15:00 18:00",
@@ -347,7 +347,7 @@ window.routeData = [
     "operator": "ASOTRAPUSA",
     "source": "https://transporteensamana.com/listado/asotrapusa/",
     "fare": 200,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "status": "third-party",
     "schedule": [
       "07:00 14:00",
@@ -361,7 +361,7 @@ window.routeData = [
     "operator": "ASOTRAPUSA",
     "source": "https://transporteensamana.com/listado/asotrapusa/",
     "fare": 200,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "status": "third-party",
     "schedule": [
       "11:00 17:00",
@@ -375,7 +375,7 @@ window.routeData = [
     "operator": "ASOTRAPUSA",
     "source": "https://transporteensamana.com/listado/asotrapusa/",
     "fare": 500,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "status": "third-party",
     "schedule": [
       "06:15 08:15 12:45",
@@ -389,7 +389,7 @@ window.routeData = [
     "operator": "ASOTRAPUSA",
     "source": "https://transporteensamana.com/listado/asotrapusa/",
     "fare": 500,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "status": "third-party",
     "schedule": [
       "06:45 11:30 15:00",
@@ -403,7 +403,7 @@ window.routeData = [
     "operator": "ASOTRAPUSA",
     "source": "https://transporteensamana.com/listado/asotrapusa/",
     "fare": 350,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "status": "third-party",
     "schedule": [
       "06:15 08:15 12:45",
@@ -417,7 +417,7 @@ window.routeData = [
     "operator": "ASOTRAPUSA",
     "source": "https://transporteensamana.com/listado/asotrapusa/",
     "fare": 350,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "status": "third-party",
     "schedule": [
       "08:20 13:05 16:20",
@@ -431,7 +431,7 @@ window.routeData = [
     "operator": "ASOTRAPUSA",
     "source": "https://transporteensamana.com/listado/asotrapusa/",
     "fare": 500,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "status": "third-party",
     "schedule": [
       "06:30",
@@ -445,7 +445,7 @@ window.routeData = [
     "operator": "ASOTRAPUSA",
     "source": "https://transporteensamana.com/listado/asotrapusa/",
     "fare": 500,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "status": "third-party",
     "schedule": [
       "13:00",
@@ -465,10 +465,10 @@ window.routeData = [
     "priceSource": "https://quisqueyard.com.do/2026/05/26/suben-tarifas-de-autobuses-en-rutas-del-este-y-sur/",
     "sourceChecks": {
       "priceSource": {
-        "date": "2026-12-20",
-        "hash": "ab1560fe2de14719e441e63192968fcf221553363345611b3887c374e6a9b73e",
-        "state": "reachable",
-        "needsReview": false
+        "date": "2026-12-27",
+        "hash": "1b3504bd10d7f5135ca542b1f1076ac89c8f63e8473c2bbf3e8db3e71a74edbe",
+        "state": "changed",
+        "needsReview": true
       }
     }
   },
@@ -484,10 +484,10 @@ window.routeData = [
     "priceSource": "https://quisqueyard.com.do/2026/05/26/suben-tarifas-de-autobuses-en-rutas-del-este-y-sur/",
     "sourceChecks": {
       "priceSource": {
-        "date": "2026-12-20",
-        "hash": "ab1560fe2de14719e441e63192968fcf221553363345611b3887c374e6a9b73e",
-        "state": "reachable",
-        "needsReview": false
+        "date": "2026-12-27",
+        "hash": "1b3504bd10d7f5135ca542b1f1076ac89c8f63e8473c2bbf3e8db3e71a74edbe",
+        "state": "changed",
+        "needsReview": true
       }
     }
   },
@@ -762,10 +762,10 @@ window.routeData = [
     "note": "RD$ 185 (03/2025) · confirmar con operador",
     "sourceChecks": {
       "source": {
-        "date": "2026-12-20",
-        "hash": "ba9851ddac9382b39c34f3ea8f2f08cae068ff6a100e4992ed5c30bf8deeb04e",
-        "state": "reachable",
-        "needsReview": false
+        "date": "2026-12-27",
+        "hash": "f140226ac6fe030d37423fe5c300d1c45c043d885bbccfdb9f327800dca1c86b",
+        "state": "changed",
+        "needsReview": true
       }
     }
   },
@@ -797,10 +797,10 @@ window.routeData = [
     "note": "RD$ 135 (03/2025) · confirmar con operador",
     "sourceChecks": {
       "source": {
-        "date": "2026-12-20",
-        "hash": "ba9851ddac9382b39c34f3ea8f2f08cae068ff6a100e4992ed5c30bf8deeb04e",
-        "state": "reachable",
-        "needsReview": false
+        "date": "2026-12-27",
+        "hash": "f140226ac6fe030d37423fe5c300d1c45c043d885bbccfdb9f327800dca1c86b",
+        "state": "changed",
+        "needsReview": true
       }
     }
   },
@@ -832,10 +832,10 @@ window.routeData = [
     "note": "RD$ 95 (03/2025) · confirmar con operador",
     "sourceChecks": {
       "source": {
-        "date": "2026-12-20",
-        "hash": "ba9851ddac9382b39c34f3ea8f2f08cae068ff6a100e4992ed5c30bf8deeb04e",
-        "state": "reachable",
-        "needsReview": false
+        "date": "2026-12-27",
+        "hash": "f140226ac6fe030d37423fe5c300d1c45c043d885bbccfdb9f327800dca1c86b",
+        "state": "changed",
+        "needsReview": true
       }
     }
   },
@@ -850,10 +850,10 @@ window.routeData = [
     "note": "RD$ 205 (03/2025) · confirmar con operador",
     "sourceChecks": {
       "source": {
-        "date": "2026-12-20",
-        "hash": "ba9851ddac9382b39c34f3ea8f2f08cae068ff6a100e4992ed5c30bf8deeb04e",
-        "state": "reachable",
-        "needsReview": false
+        "date": "2026-12-27",
+        "hash": "f140226ac6fe030d37423fe5c300d1c45c043d885bbccfdb9f327800dca1c86b",
+        "state": "changed",
+        "needsReview": true
       }
     }
   },
@@ -983,20 +983,20 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "times": "06:00 06:30 06:45 07:00 07:15 07:45 08:00 08:30 09:00 09:30 10:00 10:30 11:00 11:30 12:00 12:30 13:00 13:30 14:00 14:30 15:00 15:30 16:00 16:30 17:00 17:30 18:00 19:00 20:00",
       "min": 450,
       "max": 450
     },
     "terminalFrom": "Santo Domingo 27 de Febrero",
     "terminalTo": "Santiago Las Colinas",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "caribePair": [
       8,
       9
     ],
     "datedPrevious": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "times": "06:00 06:30 06:45 07:00 07:15 07:45 08:00 08:30 09:00 09:30 10:00 10:30 11:00 11:30 12:00 12:30 13:00 13:30 14:00 14:30 15:00 15:30 16:00 16:30 17:00 17:30 18:00 19:00 20:00",
       "min": 450,
       "max": 450
@@ -1009,7 +1009,7 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "times": "06:00 06:30 07:00 07:30 08:00 08:30 09:00 09:30 10:00 10:30 11:00 11:30 12:00 12:30 13:00 13:30 14:00 14:30 15:00 15:30 16:00 16:30 17:00 17:30 18:00 18:30 19:00 19:30",
       "min": 600,
       "max": 650,
@@ -1026,13 +1026,13 @@ window.routeData = [
     },
     "terminalFrom": "Santo Domingo 27 de Febrero",
     "terminalTo": "Puerto Plata",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "caribePair": [
       8,
       10
     ],
     "datedPrevious": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "times": "06:00 06:30 07:00 07:30 08:00 08:30 09:00 09:30 10:00 10:30 11:00 11:30 12:00 12:30 13:00 13:30 14:00 14:30 15:00 15:30 16:00 16:30 17:00 17:30 18:00 18:30 19:00 19:30",
       "min": 600,
       "max": 650,
@@ -1055,7 +1055,7 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "times": "06:00 06:30 07:00 07:30 08:00 08:30 09:00 09:30 10:00 10:30 11:00 11:30 12:00 12:30 13:00 13:30 14:00 14:30 15:00 15:30 16:00 16:30 17:00 17:30 18:00 18:30 19:00 19:30",
       "min": 600,
       "max": 650,
@@ -1072,13 +1072,13 @@ window.routeData = [
     },
     "terminalFrom": "Santo Domingo 27 de Febrero",
     "terminalTo": "Sosua",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "caribePair": [
       8,
       21
     ],
     "datedPrevious": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "times": "06:00 06:30 07:00 07:30 08:00 08:30 09:00 09:30 10:00 10:30 11:00 11:30 12:00 12:30 13:00 13:30 14:00 14:30 15:00 15:30 16:00 16:30 17:00 17:30 18:00 18:30 19:00 19:30",
       "min": 600,
       "max": 650,
@@ -1101,20 +1101,20 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "times": "07:00 16:00",
       "min": 550,
       "max": 550
     },
     "terminalFrom": "Santo Domingo 27 de Febrero",
     "terminalTo": "CONSTANZA",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "caribePair": [
       8,
       44
     ],
     "datedPrevious": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "times": "07:00 16:00",
       "min": 550,
       "max": 550
@@ -1127,20 +1127,20 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "times": "07:00 08:00 09:30 10:00 13:00 14:30 16:00 16:30",
       "min": 550,
       "max": 550
     },
     "terminalFrom": "Santo Domingo 27 de Febrero",
     "terminalTo": "Samaná",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "caribePair": [
       8,
       25
     ],
     "datedPrevious": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "times": "07:00 08:00 09:30 10:00 13:00 14:30 16:00 16:30",
       "min": 550,
       "max": 550
@@ -1153,20 +1153,20 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "times": "06:00 06:30 06:45 07:00 07:15 07:30 07:45 08:00 08:30 09:00 09:30 10:00 10:30 11:00 11:30 12:00 12:30 13:00 13:30 14:00 14:30 15:00 15:30 15:45 16:00 16:15 16:30 17:00 17:30 17:45 18:00 18:30 19:00 19:30 20:00",
       "min": 400,
       "max": 400
     },
     "terminalFrom": "Santo Domingo 27 de Febrero",
     "terminalTo": "La Vega",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "caribePair": [
       8,
       11
     ],
     "datedPrevious": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "times": "06:00 06:30 06:45 07:00 07:15 07:30 07:45 08:00 08:30 09:00 09:30 10:00 10:30 11:00 11:30 12:00 12:30 13:00 13:30 14:00 14:30 15:00 15:30 15:45 16:00 16:15 16:30 17:00 17:30 17:45 18:00 18:30 19:00 19:30 20:00",
       "min": 400,
       "max": 400
@@ -1179,20 +1179,20 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "times": "07:00 08:30 09:30 11:00 13:30 14:30 16:15 18:00",
       "min": 550,
       "max": 550
     },
     "terminalFrom": "Santo Domingo 27 de Febrero",
     "terminalTo": "Jarabacoa",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "caribePair": [
       8,
       15
     ],
     "datedPrevious": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "times": "07:00 08:30 09:30 11:00 13:30 14:30 16:15 18:00",
       "min": 550,
       "max": 550
@@ -1205,20 +1205,20 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "times": "06:15 10:00 13:45 18:30",
       "min": 550,
       "max": 550
     },
     "terminalFrom": "Santo Domingo 27 de Febrero",
     "terminalTo": "Barahona",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "caribePair": [
       8,
       28
     ],
     "datedPrevious": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "times": "06:15 10:00 13:45 18:30",
       "min": 550,
       "max": 550
@@ -1231,20 +1231,20 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "times": "06:30 10:15 14:00 18:45",
       "min": 550,
       "max": 550
     },
     "terminalFrom": "Santo Domingo 27 de Febrero",
     "terminalTo": "San Juan de La Maguana",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "caribePair": [
       8,
       29
     ],
     "datedPrevious": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "times": "06:30 10:15 14:00 18:45",
       "min": 550,
       "max": 550
@@ -1257,20 +1257,20 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "times": "06:00 06:30 07:00 08:00 09:30 13:00 14:00 15:30 16:30",
       "min": 600,
       "max": 600
     },
     "terminalFrom": "Santo Domingo 27 de Febrero",
     "terminalTo": "Dajabón",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "caribePair": [
       8,
       17
     ],
     "datedPrevious": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "times": "06:00 06:30 07:00 08:00 09:30 13:00 14:00 15:30 16:30",
       "min": 600,
       "max": 600
@@ -1283,20 +1283,20 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "times": "07:00 08:00 09:00 09:30 10:00 12:00 13:00 14:00 15:00 16:00",
       "min": 550,
       "max": 550
     },
     "terminalFrom": "Santo Domingo 27 de Febrero",
     "terminalTo": "Nagua",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "caribePair": [
       8,
       16
     ],
     "datedPrevious": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "times": "07:00 08:00 09:00 09:30 10:00 12:00 13:00 14:00 15:00 16:00",
       "min": 550,
       "max": 550
@@ -1309,20 +1309,20 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "times": "07:00 08:00 09:30 10:00 11:00 12:00 13:00 14:00 15:00 16:00 17:00 18:00 19:00",
       "min": 450,
       "max": 450
     },
     "terminalFrom": "Santo Domingo 27 de Febrero",
     "terminalTo": "San Francisco de Macorís",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "caribePair": [
       8,
       12
     ],
     "datedPrevious": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "times": "07:00 08:00 09:30 10:00 11:00 12:00 13:00 14:00 15:00 16:00 17:00 18:00 19:00",
       "min": 450,
       "max": 450
@@ -1335,20 +1335,20 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "times": "05:30 06:00 06:40 07:15 07:45 08:00 08:30 08:45 09:00 09:15 09:30 09:45 10:00 10:30 11:15 11:30 12:15 12:45 13:15 14:15 15:00 15:15 15:45 16:15 16:30 16:45 17:15 17:45 18:00 18:15 18:45 19:15 19:30 20:15",
       "min": 450,
       "max": 450
     },
     "terminalFrom": "Santiago Las Colinas",
     "terminalTo": "Santo Domingo 27 de Febrero",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "caribePair": [
       9,
       8
     ],
     "datedPrevious": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "times": "05:30 06:00 06:40 07:15 07:45 08:00 08:30 08:45 09:00 09:15 09:30 09:45 10:00 10:30 11:15 11:30 12:15 12:45 13:15 14:15 15:00 15:15 15:45 16:15 16:30 16:45 17:15 17:45 18:00 18:15 18:45 19:15 19:30 20:15",
       "min": 450,
       "max": 450
@@ -1361,7 +1361,7 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "times": "05:30 06:00 06:30 07:00 07:30 08:00 08:30 09:00 09:30 10:00 10:30 11:00 11:30 12:00 12:30 13:00 13:30 14:00 14:30 15:00 15:30 16:00 16:30 17:00 17:30 18:00 18:30 19:00",
       "min": 600,
       "max": 650,
@@ -1378,13 +1378,13 @@ window.routeData = [
     },
     "terminalFrom": "Puerto Plata",
     "terminalTo": "Santo Domingo 27 de Febrero",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "caribePair": [
       10,
       8
     ],
     "datedPrevious": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "times": "05:30 06:00 06:30 07:00 07:30 08:00 08:30 09:00 09:30 10:00 10:30 11:00 11:30 12:00 12:30 13:00 13:30 14:00 14:30 15:00 15:30 16:00 16:30 17:00 17:30 18:00 18:30 19:00",
       "min": 600,
       "max": 650,
@@ -1407,7 +1407,7 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "times": "04:50 05:20 05:50 06:20 06:50 07:20 07:50 08:20 08:50 09:20 09:50 10:20 10:50 11:20 11:50 12:20 12:50 13:20 13:50 14:20 14:50 15:20 15:50 16:20 16:50 17:20 17:50 18:20",
       "min": 600,
       "max": 650,
@@ -1424,13 +1424,13 @@ window.routeData = [
     },
     "terminalFrom": "Sosua",
     "terminalTo": "Santo Domingo 27 de Febrero",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "caribePair": [
       21,
       8
     ],
     "datedPrevious": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "times": "04:50 05:20 05:50 06:20 06:50 07:20 07:50 08:20 08:50 09:20 09:50 10:20 10:50 11:20 11:50 12:20 12:50 13:20 13:50 14:20 14:50 15:20 15:50 16:20 16:50 17:20 17:50 18:20",
       "min": 600,
       "max": 650,
@@ -1453,20 +1453,20 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "times": "07:00 16:30",
       "min": 550,
       "max": 550
     },
     "terminalFrom": "CONSTANZA",
     "terminalTo": "Santo Domingo 27 de Febrero",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "caribePair": [
       44,
       8
     ],
     "datedPrevious": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "times": "07:00 16:30",
       "min": 550,
       "max": 550
@@ -1479,20 +1479,20 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "times": "07:00 08:00 09:00 10:00 13:00 14:00 15:00 16:00",
       "min": 550,
       "max": 550
     },
     "terminalFrom": "Samaná",
     "terminalTo": "Santo Domingo 27 de Febrero",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "caribePair": [
       25,
       8
     ],
     "datedPrevious": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "times": "07:00 08:00 09:00 10:00 13:00 14:00 15:00 16:00",
       "min": 550,
       "max": 550
@@ -1505,20 +1505,20 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "times": "06:40 07:15 07:45 08:10 08:15 09:10 09:50 10:15 10:45 11:00 11:15 11:20 12:15 12:30 13:15 13:40 14:20 15:00 15:20 16:10 16:30 17:00 17:20 17:45 18:10 18:30 19:00 19:30 19:50 20:20 21:00",
       "min": 400,
       "max": 400
     },
     "terminalFrom": "La Vega",
     "terminalTo": "Santo Domingo 27 de Febrero",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "caribePair": [
       11,
       8
     ],
     "datedPrevious": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "times": "06:40 07:15 07:45 08:10 08:15 09:10 09:50 10:15 10:45 11:00 11:15 11:20 12:15 12:30 13:15 13:40 14:20 15:00 15:20 16:10 16:30 17:00 17:20 17:45 18:10 18:30 19:00 19:30 19:50 20:20 21:00",
       "min": 400,
       "max": 400
@@ -1531,20 +1531,20 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "times": "06:00 07:30 10:00 11:30 13:00 14:15 17:00 18:00",
       "min": 550,
       "max": 550
     },
     "terminalFrom": "Jarabacoa",
     "terminalTo": "Santo Domingo 27 de Febrero",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "caribePair": [
       15,
       8
     ],
     "datedPrevious": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "times": "06:00 07:30 10:00 11:30 13:00 14:15 17:00 18:00",
       "min": 550,
       "max": 550
@@ -1557,20 +1557,20 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "times": "06:00 09:45 13:30 17:45",
       "min": 550,
       "max": 550
     },
     "terminalFrom": "Barahona",
     "terminalTo": "Santo Domingo 27 de Febrero",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "caribePair": [
       28,
       8
     ],
     "datedPrevious": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "times": "06:00 09:45 13:30 17:45",
       "min": 550,
       "max": 550
