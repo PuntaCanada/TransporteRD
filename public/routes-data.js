@@ -10,7 +10,8 @@ window.routeData = [
       "07:00 09:00 10:00 11:00 12:30 14:00 16:00 17:00 19:00"
     ],
     "extra": null,
-    "checked": "2026-12-31"
+    "checked": "2026-12-31",
+    "refreshState": "failed"
   },
   {
     "from": "Santo Domingo",
@@ -23,7 +24,8 @@ window.routeData = [
       "07:00 09:00 11:00 14:00 16:00 17:00 19:00"
     ],
     "extra": null,
-    "checked": "2026-12-31"
+    "checked": "2026-12-31",
+    "refreshState": "failed"
   },
   {
     "from": "Santo Domingo",
@@ -36,7 +38,8 @@ window.routeData = [
       "07:00 11:00 14:00 16:00"
     ],
     "extra": null,
-    "checked": "2026-12-31"
+    "checked": "2026-12-31",
+    "refreshState": "failed"
   },
   {
     "from": "Santiago",
@@ -49,7 +52,8 @@ window.routeData = [
       "07:00 08:40 10:40 12:40 14:30 15:40 16:40 17:40 20:00"
     ],
     "extra": "06:00 (De lunes a viernes)",
-    "checked": "2026-12-31"
+    "checked": "2026-12-31",
+    "refreshState": "failed"
   },
   {
     "from": "Santiago",
@@ -62,7 +66,8 @@ window.routeData = [
       "09:20 11:20 13:20 16:20 18:20 19:20 21:15"
     ],
     "extra": null,
-    "checked": "2026-12-31"
+    "checked": "2026-12-31",
+    "refreshState": "failed"
   },
   {
     "from": "Santiago",
@@ -75,7 +80,8 @@ window.routeData = [
       "09:20 11:20 13:20 16:20 18:20"
     ],
     "extra": null,
-    "checked": "2026-12-31"
+    "checked": "2026-12-31",
+    "refreshState": "failed"
   },
   {
     "from": "Puerto Plata",
@@ -89,7 +95,8 @@ window.routeData = [
     ],
     "extra": null,
     "note": "15:00: confirmar con operador",
-    "checked": "2026-12-31"
+    "checked": "2026-12-31",
+    "refreshState": "failed"
   },
   {
     "from": "Puerto Plata",
@@ -103,7 +110,8 @@ window.routeData = [
     ],
     "extra": null,
     "note": "15:00: confirmar con operador",
-    "checked": "2026-12-31"
+    "checked": "2026-12-31",
+    "refreshState": "failed"
   },
   {
     "from": "Sosúa",
@@ -116,7 +124,8 @@ window.routeData = [
       "10:00 13:00 14:00 17:30"
     ],
     "extra": "15:00 (De viernes a Domingo)",
-    "checked": "2026-12-31"
+    "checked": "2026-12-31",
+    "refreshState": "failed"
   },
   {
     "from": "Sosúa",
@@ -129,7 +138,8 @@ window.routeData = [
       "10:00 13:00 14:00 17:30"
     ],
     "extra": "15:00 (De viernes a Domingo)",
-    "checked": "2026-12-31"
+    "checked": "2026-12-31",
+    "refreshState": "failed"
   },
   {
     "from": "Santo Domingo",
@@ -325,7 +335,8 @@ window.routeData = [
       "05:00 07:00 09:00 11:00 14:00 15:30",
       "05:00 07:00 09:00 11:00 14:00 15:30"
     ],
-    "note": "confirmar con operador"
+    "note": "confirmar con operador",
+    "refreshState": "failed"
   },
   {
     "from": "Santo Domingo",
@@ -339,7 +350,8 @@ window.routeData = [
       "08:30 09:30 11:00 13:40 15:00 18:00",
       "08:30 09:30 11:00 13:40 15:00 18:00"
     ],
-    "note": "confirmar con operador"
+    "note": "confirmar con operador",
+    "refreshState": "failed"
   },
   {
     "from": "Las Terrenas",
@@ -353,7 +365,8 @@ window.routeData = [
       "07:00 14:00",
       "07:00 14:00"
     ],
-    "note": "confirmar con operador"
+    "note": "confirmar con operador",
+    "refreshState": "failed"
   },
   {
     "from": "Nagua",
@@ -367,7 +380,8 @@ window.routeData = [
       "11:00 17:00",
       "11:00 17:00"
     ],
-    "note": "confirmar con operador"
+    "note": "confirmar con operador",
+    "refreshState": "failed"
   },
   {
     "from": "Las Terrenas",
@@ -381,7 +395,8 @@ window.routeData = [
       "06:15 08:15 12:45",
       "06:15 08:15 12:45"
     ],
-    "note": "confirmar con operador"
+    "note": "confirmar con operador",
+    "refreshState": "failed"
   },
   {
     "from": "Santiago",
@@ -395,7 +410,8 @@ window.routeData = [
       "06:45 11:30 15:00",
       "06:45 11:30 15:00"
     ],
-    "note": "confirmar con operador"
+    "note": "confirmar con operador",
+    "refreshState": "failed"
   },
   {
     "from": "Las Terrenas",
@@ -409,7 +425,8 @@ window.routeData = [
       "06:15 08:15 12:45",
       "06:15 08:15 12:45"
     ],
-    "note": "confirmar con operador"
+    "note": "confirmar con operador",
+    "refreshState": "failed"
   },
   {
     "from": "San Francisco de Macorís",
@@ -423,7 +440,8 @@ window.routeData = [
       "08:20 13:05 16:20",
       "08:20 13:05 16:20"
     ],
-    "note": "confirmar con operador"
+    "note": "confirmar con operador",
+    "refreshState": "failed"
   },
   {
     "from": "Las Terrenas",
@@ -437,7 +455,8 @@ window.routeData = [
       "06:30",
       "06:30"
     ],
-    "note": "confirmar con operador"
+    "note": "confirmar con operador",
+    "refreshState": "failed"
   },
   {
     "from": "Puerto Plata",
@@ -451,7 +470,8 @@ window.routeData = [
       "13:00",
       "13:00"
     ],
-    "note": "confirmar con operador"
+    "note": "confirmar con operador",
+    "refreshState": "failed"
   },
   {
     "from": "Santo Domingo",
@@ -983,20 +1003,20 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "times": "06:00 06:30 06:45 07:00 07:15 07:45 08:00 08:30 09:00 09:30 10:00 10:30 11:00 11:30 12:00 12:30 13:00 13:30 14:00 14:30 15:00 15:30 16:00 16:30 17:00 17:30 18:00 19:00 20:00",
       "min": 450,
       "max": 450
     },
     "terminalFrom": "Santo Domingo 27 de Febrero",
     "terminalTo": "Santiago Las Colinas",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "caribePair": [
       8,
       9
     ],
     "datedPrevious": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "times": "06:00 06:30 06:45 07:00 07:15 07:45 08:00 08:30 09:00 09:30 10:00 10:30 11:00 11:30 12:00 12:30 13:00 13:30 14:00 14:30 15:00 15:30 16:00 16:30 17:00 17:30 18:00 19:00 20:00",
       "min": 450,
       "max": 450
@@ -1009,7 +1029,7 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "times": "06:00 06:30 07:00 07:30 08:00 08:30 09:00 09:30 10:00 10:30 11:00 11:30 12:00 12:30 13:00 13:30 14:00 14:30 15:00 15:30 16:00 16:30 17:00 17:30 18:00 18:30 19:00 19:30",
       "min": 600,
       "max": 650,
@@ -1026,13 +1046,13 @@ window.routeData = [
     },
     "terminalFrom": "Santo Domingo 27 de Febrero",
     "terminalTo": "Puerto Plata",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "caribePair": [
       8,
       10
     ],
     "datedPrevious": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "times": "06:00 06:30 07:00 07:30 08:00 08:30 09:00 09:30 10:00 10:30 11:00 11:30 12:00 12:30 13:00 13:30 14:00 14:30 15:00 15:30 16:00 16:30 17:00 17:30 18:00 18:30 19:00 19:30",
       "min": 600,
       "max": 650,
@@ -1055,7 +1075,7 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "times": "06:00 06:30 07:00 07:30 08:00 08:30 09:00 09:30 10:00 10:30 11:00 11:30 12:00 12:30 13:00 13:30 14:00 14:30 15:00 15:30 16:00 16:30 17:00 17:30 18:00 18:30 19:00 19:30",
       "min": 600,
       "max": 650,
@@ -1072,13 +1092,13 @@ window.routeData = [
     },
     "terminalFrom": "Santo Domingo 27 de Febrero",
     "terminalTo": "Sosua",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "caribePair": [
       8,
       21
     ],
     "datedPrevious": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "times": "06:00 06:30 07:00 07:30 08:00 08:30 09:00 09:30 10:00 10:30 11:00 11:30 12:00 12:30 13:00 13:30 14:00 14:30 15:00 15:30 16:00 16:30 17:00 17:30 18:00 18:30 19:00 19:30",
       "min": 600,
       "max": 650,
@@ -1101,20 +1121,20 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "times": "07:00 16:00",
       "min": 550,
       "max": 550
     },
     "terminalFrom": "Santo Domingo 27 de Febrero",
     "terminalTo": "CONSTANZA",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "caribePair": [
       8,
       44
     ],
     "datedPrevious": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "times": "07:00 16:00",
       "min": 550,
       "max": 550
@@ -1127,20 +1147,20 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "times": "07:00 08:00 09:30 10:00 13:00 14:30 16:00 16:30",
       "min": 550,
       "max": 550
     },
     "terminalFrom": "Santo Domingo 27 de Febrero",
     "terminalTo": "Samaná",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "caribePair": [
       8,
       25
     ],
     "datedPrevious": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "times": "07:00 08:00 09:30 10:00 13:00 14:30 16:00 16:30",
       "min": 550,
       "max": 550
@@ -1153,20 +1173,20 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "times": "06:00 06:30 06:45 07:00 07:15 07:30 07:45 08:00 08:30 09:00 09:30 10:00 10:30 11:00 11:30 12:00 12:30 13:00 13:30 14:00 14:30 15:00 15:30 15:45 16:00 16:15 16:30 17:00 17:30 17:45 18:00 18:30 19:00 19:30 20:00",
       "min": 400,
       "max": 400
     },
     "terminalFrom": "Santo Domingo 27 de Febrero",
     "terminalTo": "La Vega",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "caribePair": [
       8,
       11
     ],
     "datedPrevious": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "times": "06:00 06:30 06:45 07:00 07:15 07:30 07:45 08:00 08:30 09:00 09:30 10:00 10:30 11:00 11:30 12:00 12:30 13:00 13:30 14:00 14:30 15:00 15:30 15:45 16:00 16:15 16:30 17:00 17:30 17:45 18:00 18:30 19:00 19:30 20:00",
       "min": 400,
       "max": 400
@@ -1179,20 +1199,20 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "times": "07:00 08:30 09:30 11:00 13:30 14:30 16:15 18:00",
       "min": 550,
       "max": 550
     },
     "terminalFrom": "Santo Domingo 27 de Febrero",
     "terminalTo": "Jarabacoa",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "caribePair": [
       8,
       15
     ],
     "datedPrevious": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "times": "07:00 08:30 09:30 11:00 13:30 14:30 16:15 18:00",
       "min": 550,
       "max": 550
@@ -1205,20 +1225,20 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "times": "06:15 10:00 13:45 18:30",
       "min": 550,
       "max": 550
     },
     "terminalFrom": "Santo Domingo 27 de Febrero",
     "terminalTo": "Barahona",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "caribePair": [
       8,
       28
     ],
     "datedPrevious": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "times": "06:15 10:00 13:45 18:30",
       "min": 550,
       "max": 550
@@ -1231,20 +1251,20 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "times": "06:30 10:15 14:00 18:45",
       "min": 550,
       "max": 550
     },
     "terminalFrom": "Santo Domingo 27 de Febrero",
     "terminalTo": "San Juan de La Maguana",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "caribePair": [
       8,
       29
     ],
     "datedPrevious": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "times": "06:30 10:15 14:00 18:45",
       "min": 550,
       "max": 550
@@ -1257,20 +1277,20 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "times": "06:00 06:30 07:00 08:00 09:30 13:00 14:00 15:30 16:30",
       "min": 600,
       "max": 600
     },
     "terminalFrom": "Santo Domingo 27 de Febrero",
     "terminalTo": "Dajabón",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "caribePair": [
       8,
       17
     ],
     "datedPrevious": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "times": "06:00 06:30 07:00 08:00 09:30 13:00 14:00 15:30 16:30",
       "min": 600,
       "max": 600
@@ -1283,20 +1303,20 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "times": "07:00 08:00 09:00 09:30 10:00 12:00 13:00 14:00 15:00 16:00",
       "min": 550,
       "max": 550
     },
     "terminalFrom": "Santo Domingo 27 de Febrero",
     "terminalTo": "Nagua",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "caribePair": [
       8,
       16
     ],
     "datedPrevious": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "times": "07:00 08:00 09:00 09:30 10:00 12:00 13:00 14:00 15:00 16:00",
       "min": 550,
       "max": 550
@@ -1309,20 +1329,20 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "times": "07:00 08:00 09:30 10:00 11:00 12:00 13:00 14:00 15:00 16:00 17:00 18:00 19:00",
       "min": 450,
       "max": 450
     },
     "terminalFrom": "Santo Domingo 27 de Febrero",
     "terminalTo": "San Francisco de Macorís",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "caribePair": [
       8,
       12
     ],
     "datedPrevious": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "times": "07:00 08:00 09:30 10:00 11:00 12:00 13:00 14:00 15:00 16:00 17:00 18:00 19:00",
       "min": 450,
       "max": 450
@@ -1335,20 +1355,20 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "times": "05:30 06:00 06:40 07:15 07:45 08:00 08:30 08:45 09:00 09:15 09:30 09:45 10:00 10:30 11:15 11:30 12:15 12:45 13:15 14:15 15:00 15:15 15:45 16:15 16:30 16:45 17:15 17:45 18:00 18:15 18:45 19:15 19:30 20:15",
       "min": 450,
       "max": 450
     },
     "terminalFrom": "Santiago Las Colinas",
     "terminalTo": "Santo Domingo 27 de Febrero",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "caribePair": [
       9,
       8
     ],
     "datedPrevious": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "times": "05:30 06:00 06:40 07:15 07:45 08:00 08:30 08:45 09:00 09:15 09:30 09:45 10:00 10:30 11:15 11:30 12:15 12:45 13:15 14:15 15:00 15:15 15:45 16:15 16:30 16:45 17:15 17:45 18:00 18:15 18:45 19:15 19:30 20:15",
       "min": 450,
       "max": 450
@@ -1361,7 +1381,7 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "times": "05:30 06:00 06:30 07:00 07:30 08:00 08:30 09:00 09:30 10:00 10:30 11:00 11:30 12:00 12:30 13:00 13:30 14:00 14:30 15:00 15:30 16:00 16:30 17:00 17:30 18:00 18:30 19:00",
       "min": 600,
       "max": 650,
@@ -1378,13 +1398,13 @@ window.routeData = [
     },
     "terminalFrom": "Puerto Plata",
     "terminalTo": "Santo Domingo 27 de Febrero",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "caribePair": [
       10,
       8
     ],
     "datedPrevious": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "times": "05:30 06:00 06:30 07:00 07:30 08:00 08:30 09:00 09:30 10:00 10:30 11:00 11:30 12:00 12:30 13:00 13:30 14:00 14:30 15:00 15:30 16:00 16:30 17:00 17:30 18:00 18:30 19:00",
       "min": 600,
       "max": 650,
@@ -1407,7 +1427,7 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "times": "04:50 05:20 05:50 06:20 06:50 07:20 07:50 08:20 08:50 09:20 09:50 10:20 10:50 11:20 11:50 12:20 12:50 13:20 13:50 14:20 14:50 15:20 15:50 16:20 16:50 17:20 17:50 18:20",
       "min": 600,
       "max": 650,
@@ -1424,13 +1444,13 @@ window.routeData = [
     },
     "terminalFrom": "Sosua",
     "terminalTo": "Santo Domingo 27 de Febrero",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "caribePair": [
       21,
       8
     ],
     "datedPrevious": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "times": "04:50 05:20 05:50 06:20 06:50 07:20 07:50 08:20 08:50 09:20 09:50 10:20 10:50 11:20 11:50 12:20 12:50 13:20 13:50 14:20 14:50 15:20 15:50 16:20 16:50 17:20 17:50 18:20",
       "min": 600,
       "max": 650,
@@ -1453,20 +1473,20 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "times": "07:00 16:30",
       "min": 550,
       "max": 550
     },
     "terminalFrom": "CONSTANZA",
     "terminalTo": "Santo Domingo 27 de Febrero",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "caribePair": [
       44,
       8
     ],
     "datedPrevious": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "times": "07:00 16:30",
       "min": 550,
       "max": 550
@@ -1479,20 +1499,20 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "times": "07:00 08:00 09:00 10:00 13:00 14:00 15:00 16:00",
       "min": 550,
       "max": 550
     },
     "terminalFrom": "Samaná",
     "terminalTo": "Santo Domingo 27 de Febrero",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "caribePair": [
       25,
       8
     ],
     "datedPrevious": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "times": "07:00 08:00 09:00 10:00 13:00 14:00 15:00 16:00",
       "min": 550,
       "max": 550
@@ -1505,20 +1525,20 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "times": "06:40 07:15 07:45 08:10 08:15 09:10 09:50 10:15 10:45 11:00 11:15 11:20 12:15 12:30 13:15 13:40 14:20 15:00 15:20 16:10 16:30 17:00 17:20 17:45 18:10 18:30 19:00 19:30 19:50 20:20 21:00",
       "min": 400,
       "max": 400
     },
     "terminalFrom": "La Vega",
     "terminalTo": "Santo Domingo 27 de Febrero",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "caribePair": [
       11,
       8
     ],
     "datedPrevious": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "times": "06:40 07:15 07:45 08:10 08:15 09:10 09:50 10:15 10:45 11:00 11:15 11:20 12:15 12:30 13:15 13:40 14:20 15:00 15:20 16:10 16:30 17:00 17:20 17:45 18:10 18:30 19:00 19:30 19:50 20:20 21:00",
       "min": 400,
       "max": 400
@@ -1531,20 +1551,20 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "times": "06:00 07:30 10:00 11:30 13:00 14:15 17:00 18:00",
       "min": 550,
       "max": 550
     },
     "terminalFrom": "Jarabacoa",
     "terminalTo": "Santo Domingo 27 de Febrero",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "caribePair": [
       15,
       8
     ],
     "datedPrevious": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "times": "06:00 07:30 10:00 11:30 13:00 14:15 17:00 18:00",
       "min": 550,
       "max": 550
@@ -1557,20 +1577,20 @@ window.routeData = [
     "source": "https://caribetours.com.do/reserva-viaje/",
     "fare": null,
     "dated": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "times": "06:00 09:45 13:30 17:45",
       "min": 550,
       "max": 550
     },
     "terminalFrom": "Barahona",
     "terminalTo": "Santo Domingo 27 de Febrero",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "caribePair": [
       28,
       8
     ],
     "datedPrevious": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "times": "06:00 09:45 13:30 17:45",
       "min": 550,
       "max": 550
